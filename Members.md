@@ -10,6 +10,7 @@ My name is Dean Wittich, I am a junior studying computer science at Colorado Sta
 - Dev environment: VSCode, Kate
 
 ## Grant Sinclair 
+--Image placeholder-- 
 
 My name is Grant Sinclair, I am in my final year at CSU, studying computer science. My goals are to graduate at the end of next semester and then find a job in cyber security. One of my most recent projects was helping to create a jukebox through the use of an Arduino nano and a Raspberry pi, that would play songs through RFID cards. I enjoying gaming, sports, and cooking. 
 
