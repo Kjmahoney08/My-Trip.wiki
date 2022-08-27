@@ -1,5 +1,5 @@
 ## Dean Wittich
-![Image of my dog]()
+![Image of my dog](images/Stein.jpg)
 
 My name is Dean Wittich, I am a junior studying computer science at Colorado State University. My main interest is to learn more about machine learning and artificial intelligence, and hopefully find employment in this field. My most recent project was creating a physical chess board game that recorded moves through key switches to be sent to a server for future reviewing of the game. I enjoy playing bass guitar, reading, and sneakers.
 
