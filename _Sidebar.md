@@ -1,0 +1,24 @@
+[t18 Team 18!](Home)
+
+Sprints
+- Sprint 1
+- Sprint 2
+- Sprint 3
+- Sprint 4
+- Sprint 5
+
+Reviews
+- Code Inspection 3
+- Code Inspection 4
+- Code Inspection 5
+- User Experience 4
+- User Experience 5
+
+Checklists
+- Code Inspection
+- Pull Request Review
+- User Experience
+
+Team
+- [Member](Member)
+- Working Preferences
