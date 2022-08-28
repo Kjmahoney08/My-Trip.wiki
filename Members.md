@@ -19,4 +19,15 @@ My name is Grant Sinclair, I am in my final year at CSU, studying computer scien
 - NetID: grantcs
 - GitHub: Grant-Sinclair
 - Dev environment: VSCode
+
+## Nathan Ritter
+--Image Placeholder--
+
+My name is Nathan Ritter. I am an online student and Senior at CSU, majoring in Computer Science. I currently work as a Defensive Cyber Operations Analyst on a contract for the US Space Force. Once I complete my B.S. in Computer Science, I plan to start transitioning into penetration testing. I previously served in the US Air Force for six years. While I was in the Air Force, I led a team that migrated a fuels and logistics program to a new hosting platform and, in the process, rebuilt the servers from the ground up. In my free time, I enjoy Dungeons & Dragons, video games, and spending time with my family.
+
+**Contact**
+- Email: nritter8@colostate.edu
+- NetID: nritter8
+- GitHub: nritter8
+- Dev environment: vsCode, both with a Docker image and via a VPN to the CSU lab machines
  
