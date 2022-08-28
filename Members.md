@@ -30,4 +30,14 @@ My name is Nathan Ritter. I am an online student and Senior at CSU, majoring in 
 - NetID: nritter8
 - GitHub: nritter8
 - Dev environment: vsCode, both with a Docker image and via a VPN to the CSU lab machines
- 
+
+## Kaden Mahoney
+![Image of me](https://raw.githubusercontent.com/CSU-CS-314-Fall-2022/t18/main/images/IMG_2322.JPG?token=GHSAT0AAAAAABX7FERCFWWZZNY45VPQLAOYYYL6CFA)
+
+My name is Kaden Mahoney, I am currently a junior for the computer science major at Colorado State University with a concentration in networks and security. I graduate December of 2023 with a Bachelors to hopefully begin a career in the cybersecurity field or the software engineering field. Recently I have programmed algorithms in python to show which is most efficient with large computations as well as using Docker to establish client-server relationships in programs. I was born and raised in Colorado and therefore love the outdoors. 
+
+**Contact**
+- Email: kjm43@colostate.edu
+- NetID: kjm43
+- GitHub: Kjmahoney08
+- Dev enviroment: VSCode, IntelliJ
