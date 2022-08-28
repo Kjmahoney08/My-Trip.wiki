@@ -1,5 +1,5 @@
-# t18 The Argon-auts (pending team approval)
-*image*
+# t18 The Argon-auts
+![Image of argonauts](https://github.com/CSU-CS-314-Fall-2022/t18/blob/2d83dddb9d505cd9d7d4e5d3fbf88043a150440e/images/argonauts.jpg)
 
 **We are Forming!**
 
