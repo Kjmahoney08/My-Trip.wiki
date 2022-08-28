@@ -1,4 +1,4 @@
-# t18 Team 18!
+# t18 The Argon-auts (pending team approval)
 *image*
 
 **We are Forming!**
