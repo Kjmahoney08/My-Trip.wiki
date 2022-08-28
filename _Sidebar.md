@@ -1,4 +1,4 @@
-[t18 Team 18!](Home)
+[t18 The Argon-auts](Home)
 
 Sprints
 - Sprint 1
