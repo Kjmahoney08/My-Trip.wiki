@@ -5,4 +5,4 @@
 
 ## Mission
 
-Our mission is to empower each other and turn our dreams into reality. As we explore the ever-unfolding landscape of Software Development, we will meet and overcome every challenge through ingenuity and comradery. (pending team approval)
+Our mission is to empower each other and turn our dreams into reality. As we explore the ever-unfolding landscape of Software Development, we will meet and overcome every challenge through ingenuity and comradery.
