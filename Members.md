@@ -41,3 +41,14 @@ My name is Kaden Mahoney, I am currently a junior for the computer science major
 - NetID: kjm43
 - GitHub: Kjmahoney08
 - Dev enviroment: VSCode, IntelliJ
+
+## Shashank Subedi
+![Avatar](https://github.com/CSU-CS-314-Fall-2022/t18/blob/63acae7ca298c1f84d5e32f936fa92eec22cc627/images/Monk.jpg)
+
+I am Shashank. I am a senior studying Computer Science and Math. I want to work as a Systems Engineer upon graduation. My most recent work was a research paper that compared the accuracy of various neural networks, PCA, SVR, and a hybrid of those models in predicting the closing price of the stock market. I enjoy playing the guitar, cooking, and playing soccer. 
+
+**Contact**
+- Email: shank007@colostate.edu
+- NetID: shank007
+- GitHub: shashnk007
+- Dev environment: VSCode, IDEA
