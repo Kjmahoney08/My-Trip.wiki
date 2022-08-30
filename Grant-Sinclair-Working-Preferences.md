@@ -1,4 +1,3 @@
-## Preferences for Nathan Ritter
 1. Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
 2. What are your expectations about what your team will accomplish this semester?
