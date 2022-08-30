@@ -30,26 +30,26 @@
    * Its up to the group to figure out why this happened and make sure it wont happen again. If there are any doubts the instructor should be involved. 
    
 10. What happens if people have different opinions on the quality of the work?
-   * Those with a higher standard should show those with a lower standard how to complete the work at a higher level and make them a better computer scientist without doing the work for them. 
+    * Those with a higher standard should show those with a lower standard how to complete the work at a higher level and make them a better computer scientist without doing the work for them. 
     
 11. How will you deal with different work habits of team members?
-   * It might be difficult in the beginning, some concessions may have to be made, but the group should be able to figure it out. 
+    * It might be difficult in the beginning, some concessions may have to be made, but the group should be able to figure it out. 
   
 12. Do you want to have a standing meeting time outside of class?
-   * I am fine with a standing meeting if it is what the other group members would prefer. 
+    * I am fine with a standing meeting if it is what the other group members would prefer. 
    
 13. How often do you think the team will need to meet outside of class?
-   * I think it would be good to meet if we are really struggling on a single part of the project but with the time 2 times a week in class and through the use of team communication it probably wont be that much. 
+    * I think it would be good to meet if we are really struggling on a single part of the project but with the time 2 times a week in class and through the use of team communication it probably wont be that much. 
    
 14. Will you need approval of every team member before making a decision?
-   * We should all try to agree on the bigger aspects of the project, but if its something trivial then no. 
+    * We should all try to agree on the bigger aspects of the project, but if its something trivial then no. 
    
 15. What will you do if every team member except one agrees on something?
-   * Try and figure out why they dont agree and if no comprise is available then a decision has to be made, we cant get stopped on something, so majority can decide for the group.
+    * Try and figure out why they dont agree and if no comprise is available then a decision has to be made, we cant get stopped on something, so majority can decide for the group.
    
 16. What will you do if one person seems to be dominating the team process?
-   * This should be voiced, there are many reasons this could be happening and if you dont speak up nothing will happen. 
+    * This should be voiced, there are many reasons this could be happening and if you dont speak up nothing will happen. 
     
 17. What will you do if you feel most of the facilitation responsibilities are falling on you?
-   * Once again voice your concerns to the group and if this doesn't work, the instructor can be contacted. 
+    * Once again voice your concerns to the group and if this doesn't work, the instructor can be contacted. 
    
