@@ -1,6 +1,6 @@
 1. Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
- *If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
+  *If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
 
 2. What are your expectations about what your team will accomplish this semester?
  *I expect us to finish our tasks earlier than the due date and use the remaining time to work out bugs and improve the project. 
