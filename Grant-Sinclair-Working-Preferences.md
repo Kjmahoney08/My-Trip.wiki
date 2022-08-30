@@ -1,21 +1,24 @@
 1. Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
-  *If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
+  * If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
 
 2. What are your expectations about what your team will accomplish this semester?
- *I expect us to finish our tasks earlier than the due date and use the remaining time to work out bugs and improve the project. 
+
+ * I expect us to finish our tasks earlier than the due date and use the remaining time to work out bugs and improve the project. 
   
 3. What are your personal goals for improving your teamwork and communication skills this semester?
-  *My personal goals are to ask for help when I need it, rather than taking a large amount of time being stuck. I hope this will make me better at communicating places where I struggle while working as team.
+  
+* My personal goals are to ask for help when I need it, rather than taking a large amount of time being stuck. I hope this will make me better at communicating places where I struggle while working as team.
    
 4. What kinds of obstacles might you encounter in trying to reach both your team and personal goals?
-   *Some obstacles we might encounter could be sickness, motivation issues, and differences in opinion. 
+  
+ * Some obstacles we might encounter could be sickness, motivation issues, and differences in opinion. 
    
 5. What happens if some people on the team want to get an “A” while others think a “B” will be acceptable?
    *If some people only want to get a B then its up to the people who want to get an A to show them what could be done to get an A, motive them, and if nothing else talk to the instructor, however if this fails separate grades are reflected in the individual scores.
   
 6. Is it acceptable for some team members to do more work on the assignment in order to get an “A”?
-   *It is acceptable for some team members to do more work. While I hope we will all be good teammates and coordinate on the project, it is possible someone will need or want to do more work. However, this is not an excuse to be a couch potato, the team should also make sure everyone is able to do their own part. 
+   * It is acceptable for some team members to do more work. While I hope we will all be good teammates and coordinate on the project, it is possible someone will need or want to do more work. However, this is not an excuse to be a couch potato, the team should also make sure everyone is able to do their own part. 
   
 7. How much time per week do you anticipate it will take to make the project successful?
    *I anticipate it will take around 5-6 hours per week per person to make the project successful, although I have not participate in a project like this it could be more or less.
