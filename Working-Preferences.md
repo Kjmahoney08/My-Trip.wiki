@@ -1,3 +1,4 @@
+#Grant Sinclair
 1. Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
    * If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
