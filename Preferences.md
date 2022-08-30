@@ -5,3 +5,4 @@ Insert team preferences after discussion.
 ## Individual Working Preferences
 
   * [Nathan Ritter](../wiki/Nathan-Ritter-Working-Preferences)
+  * [Grant Sinclair](../wiki/Grant-Sinclair-Working-Preferences)
