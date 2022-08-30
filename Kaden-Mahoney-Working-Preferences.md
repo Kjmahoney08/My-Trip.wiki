@@ -1,3 +1,4 @@
+## Preferences
 ### Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
 I check my phone the most often throughout the day so if you HAVE to reach me text is the best option, though I will be checking slack multiple times a day as well. Also, I stay up pretty late so I am reachable till around 2am.
