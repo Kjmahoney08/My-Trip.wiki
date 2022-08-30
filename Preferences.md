@@ -6,3 +6,4 @@ Insert team preferences after discussion.
 
   * [Nathan Ritter](../wiki/Nathan-Ritter-Working-Preferences)
   * [Grant Sinclair](../wiki/Grant-Sinclair-Working-Preferences)
+  * [Kaden Mahoney](../wiki/Kaden-Mahoney-Working-Preferences)
