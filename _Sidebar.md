@@ -21,4 +21,4 @@ Checklists
 
 Team
 - [Member](Members)
-- Working Preferences
+- [Working Preferences](Preferences)
