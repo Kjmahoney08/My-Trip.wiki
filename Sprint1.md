@@ -5,7 +5,7 @@ Sprint Goal: **Tell them who we are.**
 
 Sprint Leader: **first last**
 
-# Definition of Done
+## Definition of Done
    * The Increment release for `v1.x` was created as a GitHub Release and deployed on black-bottle under SPRINT.
    * The sprint wiki document is updated with planned epics, scrums, metrics, review, retrospective, and design.
-# Policies
+## Policies
