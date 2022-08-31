@@ -9,7 +9,7 @@ Sprint Leader: **first last**
    * The Increment release for `v1.x` was created as a GitHub Release and deployed on black-bottle under SPRINT.
    * The sprint wiki document is updated with planned epics, scrums, metrics, review, retrospective, and design.
 ## Policies
-**Mobile First Design**
+#### **Mobile First Design**
    * Design for mobile, tablet, laptop, and desktop in that order.
    * Use ReactStrap for a consistent user experience (no HTML, CSS, style, etc.).
 
