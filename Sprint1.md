@@ -9,15 +9,15 @@ Sprint Leader: **first last**
    * The Increment release for `v1.x` was created as a GitHub Release and deployed on black-bottle under SPRINT.
    * The sprint wiki document is updated with planned epics, scrums, metrics, review, retrospective, and design.
 ## Policies
-#### **Mobile First Design**
+#### Mobile First Design
    * Design for mobile, tablet, laptop, and desktop in that order.
    * Use ReactStrap for a consistent user experience (no HTML, CSS, style, etc.).
 
-**Clean Code**
+#### Clean Code
 
-**Test Driven Development**
+#### Test Driven Development
 
-**Processes**
+#### Processes
    * Main is never broken.
    * All pull request builds and tests for Main are successful.
    * All dependencies managed using Maven, npm, and WebPack.
@@ -33,31 +33,31 @@ by the end of the sprint._
    * Completed: # epics, # tasks, # story points
 
 ## Review
-**Epics completed**
+#### Epics completed
 
 _paragraphs_
 
-**Epics not completed**
+#### Epics not completed
 
 _paragraphs_
 
 ## Retrospective
-**Things that went well**
+#### Things that went well
 
 _paragraphs_
 
-**Things we need to improve**
+#### Things we need to improve
 
 _paragraphs_
 
-**One thing we will change next time**
+#### One thing we will change next time
 
 _paragraphs_
 
 ## Scrums
 _This allows us to track our progress on tasks during the scrum. The #task numbers refer to the issue numbers in GitHub._
 
-**weekday MM/DD/YY**
+#### weekday MM/DD/YY
 
    * Tasks completed:
    * Tasks in progress:
