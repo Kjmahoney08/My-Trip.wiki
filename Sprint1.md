@@ -24,7 +24,7 @@ Sprint Leader: **first last**
    * GitHub etiquette is always followed.
 
 ## Planned Epics
-_paragraph for each epic with a link to a wiki page containing the [design elements](https://github.com/CSU-CS-314-Fall-2022/t00/wiki/epic1)._
+_paragraph for each epic with a link to a wiki page containing the [design elements](https://github.com/CSU-CS-314-Fall-2022/t18/wiki/epic1)._
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
