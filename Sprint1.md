@@ -26,7 +26,8 @@ It is incredibly important that we never break the main branch of our code. If t
 All pull requests and tests for Main are successful. As it has been constantly emphasized since the start of the class pull requests and commits are not tests for our code. All the testing and vetting should have been done before we merge our branch into the main branch. All members of our group need to ensure they test before submission, and properly review our peers' merge requests to avoid issues in tests.
 
    * All dependencies managed using Maven, npm, and WebPack.
-   * GitHub etiquette is always followed.
+
+Every pull request needs to be reviewed by a peer. It is not acceptable to merge into the main branch by yourself. We have to uphold a standard for our code that improves our readability and future additions. The new code needs to be approved by another group member. If the group member wants a third opinion, they should reach out to another peer to ensure they are ready to merge the code into the main branch.
 
 ## Planned Epics
 
