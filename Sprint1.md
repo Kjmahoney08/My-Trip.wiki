@@ -30,6 +30,7 @@ _paragraph for each epic with a link to a wiki page containing the [design eleme
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
 by the end of the sprint._
    * Planned: # epics, # tasks, # story points
+
    **About data**
    
    * Add Grant's image, name, hometown, and bio to about data 
