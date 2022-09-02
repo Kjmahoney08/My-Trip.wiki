@@ -3,17 +3,10 @@
 
 ![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/0f0411147658e71bf330199f42cc1db904eced45/images/identifyUI.PNG)
 
-_notes_
+We are updating the user interface to include our team number t18 and our team name The Argon-auts so that our application correctly describes our team. 
 
-#### Client Components
-
-_client components changes diagram_
-
-
-_notes_
-
-#### Server Classes
+#### Server Classes, Client Components
 
 ![server changes](https://github.com/CSU-CS-314-Fall-2022/t18/blob/0f0411147658e71bf330199f42cc1db904eced45/images/identifyHeirarchy.PNG)
 
-_notes_
+We are not adding new classes, or altering any existing components of the application.
