@@ -33,18 +33,18 @@ by the end of the sprint._
 
    **About data**
    
-   * Add Grant's image, name, hometown, and bio to about data 
-   * Add Kaden's image, name, hometown, and bio to about data 
-   * Add Dean's image, name, hometown, and bio to about data 
-   * Add Nathan's image, name, hometown, and bio to about data 
-   * Add Shashank's image, name, hometown, and bio to about data 
+   * Add Grant's image, name, hometown, and bio to about data (1)
+   * Add Kaden's image, name, hometown, and bio to about data (1)
+   * Add Dean's image, name, hometown, and bio to about data (1)
+   * Add Nathan's image, name, hometown, and bio to about data (1)
+   * Add Shashank's image, name, hometown, and bio to about data (1)
 
    **Team identification data** 
 
-   * Pick a name to identify your team to the rest of the organization.
-   * Update the team identification (t## team name) in the browser tab (HTML Title tag), 
-   * Update the team identification in the application header
-   * Update the team identification in the server settings popup.
+   * Pick a name to identify your team to the rest of the organization. (1)
+   * Update the team identification (t## team name) in the browser tab (HTML Title tag), (1)
+   * Update the team identification in the application header and in the server settings popup. (1)
+
    * Completed: # epics, # tasks, # story points
 
 ## Review
