@@ -7,8 +7,6 @@ We plan to communicate and coordinate effectively using primarily asynchronous m
 #### Values:
 We value teamwork and accountability over everything else. As teammates, we plan to hold each other accountable while respecting one another. Open communication and dedication to the project are something we take seriously. Moreover, we value active listening and empathy towards one another. 
 
-Paragraph
-
 #### Meetings:
 
 Scheduling a standing meeting is going to be difficult with everyone's different schedules, so for right now we're going to make use of the communication platforms we have been given and go from there. We also think that meetings outside of class are going to be minuscule. However, if the need arises it looks like we may be able to make a meeting outside of class work. 
