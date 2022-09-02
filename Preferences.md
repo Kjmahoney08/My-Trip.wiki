@@ -26,3 +26,4 @@ Our team does not discourage conflict as we all understand that it is bound to h
   * [Grant Sinclair](../wiki/Grant-Sinclair-Working-Preferences)
   * [Kaden Mahoney](../wiki/Kaden-Mahoney-Working-Preferences)
   * [Dean Wittich](../wiki/Dean-Wittich-Working-Preferences)
+  * [Shashank Subedi](../wiki/Shashank-Subedi-Working-Preference)
