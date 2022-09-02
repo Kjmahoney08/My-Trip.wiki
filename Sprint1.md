@@ -32,15 +32,30 @@ Sprint Leader: **Kaden Mahoney**
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
 by the end of the sprint._
-   * Planned: # epics, # tasks, # story points
+   * Planned: 2 epics, 21 tasks, 21 story points
 
    **About data**
    
-   * Add Grant's image, name, hometown, and bio to about data (1)
-   * Add Kaden's image, name, hometown, and bio to about data (1)
-   * Add Dean's image, name, hometown, and bio to about data (1)
-   * Add Nathan's image, name, hometown, and bio to about data (1)
-   * Add Shashank's image, name, hometown, and bio to about data (1)
+   * Add Grant's image to about data (1)
+   * Add Grant's name and hometown to about data (1)
+   * Add Grant's bio to about data (1)
+
+   * Add Kaden's image to about data (1)
+   * Add Kaden's name and hometown to about data (1)
+   * Add Kaden's bio to about data (1)
+
+   * Add Dean's image to about data (1)
+   * Add Dean's name and hometown to about data (1)
+   * Add Dean's bio to about data (1)
+
+   * Add Nathan's image to about data (1)
+   * Add Nathan's name and hometown to about data (1)
+   * Add Nathan's bio to about data (1)
+
+   * Add Shashank's image to about data (1)
+   * Add Shashank's name and hometown to about data (1)
+   * Add Shashank's bio to about data (1)
+
    * Add team image to about page (1) 
    * Add team name under image in about page (1)
    * Add mission statement and team info on about page (1) 
