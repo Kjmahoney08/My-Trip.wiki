@@ -24,7 +24,6 @@ Sprint Leader: **Kaden Mahoney**
    * GitHub etiquette is always followed.
 
 ## Planned Epics
-_paragraph for each epic with a link to a wiki page containing the [design elements](https://github.com/CSU-CS-314-Fall-2022/t18/wiki/epic1)._
 
 [**About Data:**](AboutData) The user wants to know more about the team that built the application. This is an important factor in their choice of which product to use. Provide the user with information about the team and the people on the team. Provide an image and mission statement for the team. Also provide an image, name, hometown, and short biography for each team member. Use consistent style, format, and voice across all content.
 
