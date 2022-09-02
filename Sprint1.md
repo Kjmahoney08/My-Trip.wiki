@@ -3,7 +3,7 @@ Product Goal: **An easy to use, mobile, trip planning application that satisfies
 
 Sprint Goal: **Tell them who we are.**
 
-Sprint Leader: **first last**
+Sprint Leader: **Kaden Mahoney**
 
 ## Definition of Done
    * The Increment release for `v1.x` was created as a GitHub Release and deployed on black-bottle under SPRINT.
