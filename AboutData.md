@@ -2,6 +2,7 @@
 #### User Interface
 
 _user interface changes diagram_
+![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/userintDiagram.PNG)
 
 _notes_
 
