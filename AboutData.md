@@ -12,6 +12,7 @@ _notes_
 
 #### Server Classes
 
-_server class changes_
+
+![component hierarchy changes](https://github.com/CSU-CS-314-Fall-2022/t18/blob/8fcf7b3d94cd153c59229916d4df4f2c56577558/images/aboutserver.PNG)
 
 _notes_
