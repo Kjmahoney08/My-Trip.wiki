@@ -2,7 +2,7 @@
 
 #### Goals:
 
-Paragraph
+We plan to communicate and coordinate effectively using primarily asynchronous means in order to complete tasks in a timely manner. We plan to complete our tasks ahead of schedule and use the remaining time to test, troubleshoot, and polish our work. Through diligence and teamwork, we plan to deliver the best product possible and achieve an “A” in the course.
 
 #### Values:
 
