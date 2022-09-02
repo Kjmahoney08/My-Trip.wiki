@@ -13,7 +13,4 @@ Our main changes are to introduce information about our team and about our team 
 
 #### Server Classes
 
-
-![component hierarchy changes](https://github.com/CSU-CS-314-Fall-2022/t18/blob/8fcf7b3d94cd153c59229916d4df4f2c56577558/images/aboutserver.PNG)
-
-We are only changing information and will not be adding classes or creating new components.
+We are only changing information and will not be adding classes.
