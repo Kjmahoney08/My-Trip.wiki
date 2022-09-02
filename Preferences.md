@@ -18,7 +18,7 @@ Our team's primary form of communication is through Slack and email. We are able
 
 #### Conflict:
 
-Paragraph
+Our team does not discourage conflict as we all understand that it is bound to happen when working as a team. However, when a conflict does arise we, as a team, will look to resolve such problem as soon as possible as to not impede the teams overall goals. Conflicts will be resolved according to how the problem came to be. For instance, if the team were to reach a disagreement, it is up to both sides to provide reasoning and motivations civilly. From there as a team we will decide where to go from there. 
 
 ## Individual Working Preferences
 
