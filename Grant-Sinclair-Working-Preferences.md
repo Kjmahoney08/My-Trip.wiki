@@ -1,3 +1,4 @@
+#Preferences for Grant Sinclair 
 1. Is it generally easier to reach you by text, electronic mail, voice mail or something else? What hours?
 
    * If its urgent a text will be the easiest to reach me at any hour, however I will be checking slack and my email often.
@@ -52,4 +53,3 @@
     
 17. What will you do if you feel most of the facilitation responsibilities are falling on you?
     * Once again voice your concerns to the group and if this doesn't work, the instructor can be contacted. 
-   
