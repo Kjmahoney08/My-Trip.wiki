@@ -32,8 +32,11 @@ by the end of the sprint._
    * Planned: # epics, # tasks, # story points
    **About data**
    
-   * Add Grants image, name, hometown, and bio to about data 
-   * Add Grants image, name, hometown, and bio to about data 
+   * Add Grant's image, name, hometown, and bio to about data 
+   * Add Kaden's image, name, hometown, and bio to about data 
+   * Add Dean's image, name, hometown, and bio to about data 
+   * Add Nathan's image, name, hometown, and bio to about data 
+   * Add Shashank's image, name, hometown, and bio to about data 
 
    **Team identification data** 
 
