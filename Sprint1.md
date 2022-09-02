@@ -26,7 +26,7 @@ Sprint Leader: **Kaden Mahoney**
 ## Planned Epics
 _paragraph for each epic with a link to a wiki page containing the [design elements](https://github.com/CSU-CS-314-Fall-2022/t18/wiki/epic1)._
 
-[**About Data:**](AboutData)
+[**About Data:**](AboutData) The user wants to know more about the team that built the application. This is an important factor in their choice of which product to use. Provide the user with information about the team and the people on the team. Provide an image and mission statement for the team. Also provide an image, name, hometown, and short biography for each team member. Use consistent style, format, and voice across all content.
 
 [**Team Identification Data:**](TeamIdentificationData) The user wants to know the name of the team that built the application components they are currently using. Update the team identification (change **_t## team name_** to **_t18 The Argon-auts_**) in the browser tab (HTML Title tag), the application header, and the server settings popup.
 
