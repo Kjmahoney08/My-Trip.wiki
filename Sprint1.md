@@ -38,6 +38,9 @@ by the end of the sprint._
    * Add Dean's image, name, hometown, and bio to about data (1)
    * Add Nathan's image, name, hometown, and bio to about data (1)
    * Add Shashank's image, name, hometown, and bio to about data (1)
+   * Add team image to about page (1) 
+   * Add team name under image in about page (1)
+   * Add mission statement and team info on about page (1) 
 
    **Team identification data** 
 
