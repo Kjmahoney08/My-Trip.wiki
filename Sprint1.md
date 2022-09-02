@@ -30,6 +30,17 @@ _paragraph for each epic with a link to a wiki page containing the [design eleme
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
 by the end of the sprint._
    * Planned: # epics, # tasks, # story points
+   **About data**
+   
+   * Add Grants image, name, hometown, and bio to about data 
+   * Add Grants image, name, hometown, and bio to about data 
+
+   **Team identification data** 
+
+   * Pick a name to identify your team to the rest of the organization.
+   * Update the team identification (t## team name) in the browser tab (HTML Title tag), 
+   * Update the team identification in the application header
+   * Update the team identification in the server settings popup.
    * Completed: # epics, # tasks, # story points
 
 ## Review
