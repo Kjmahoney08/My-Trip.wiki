@@ -1,7 +1,7 @@
 [t18 The Argon-auts](Home)
 
 Sprints
-- [Sprint 1](Sprint_1)
+- [Sprint 1](Sprint1)
 - Sprint 2
 - Sprint 3
 - Sprint 4
