@@ -26,9 +26,9 @@ Sprint Leader: **Kaden Mahoney**
 ## Planned Epics
 _paragraph for each epic with a link to a wiki page containing the [design elements](https://github.com/CSU-CS-314-Fall-2022/t18/wiki/epic1)._
 
-**About Data**
+[**About Data:**](AboutData)
 
-**Team identification data** 
+[**Team Identification Data:**](TeamIdentificationData) The user wants to know the name of the team that built the application components they are currently using. Update the team identification (change **_t## team name_** to **_t18 The Argon-auts_**) in the browser tab (HTML Title tag), the application header, and the server settings popup.
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
