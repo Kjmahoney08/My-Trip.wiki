@@ -17,17 +17,12 @@ Sprint Leader: **Kaden Mahoney**
 
 #### Test Driven Development
 
-Our group will approach our development as being test driven. This is important because it ensures that we assure the quality of our code before it is committed. The main idea for our tests is to first ensure the code is valid and compiling, then to test that the code fulfills its task properly. Once it fulfills its task properly we will look to improve the efficiency and size of the code. Then it will be tested again. Once the code is up to our standard we will submit it to the main branch. 
-
 #### Processes
 
-It is incredibly important that we never break the main branch of our code. If this happens it will hinder others' progress with their own code and decrease the productivity of the code. In order to avoid this, we will ensure the code has been tested and refined before being admitted to our main branch. It must be peer-approved before it can move forward. If we can have more eyes on it the better.
-
-All pull requests and tests for Main are successful. As it has been constantly emphasized since the start of the class pull requests and commits are not tests for our code. All the testing and vetting should have been done before we merge our branch into the main branch. All members of our group need to ensure they test before submission, and properly review our peers' merge requests to avoid issues in tests.
-
-Our dependencies are managed using Maven, npm, and WebPack. Maven's primary use is as a build automation tool, npm is used as a package manager for JavaScript programs, and WebPack is used as a module bundler. These will work together to package and build our large amount of files in this project.
-
-Every pull request needs to be reviewed by a peer. It is not acceptable to merge into the main branch by yourself. We have to uphold a standard for our code that improves our readability and future additions. The new code needs to be approved by another group member. If the group member wants a third opinion, they should reach out to another peer to ensure they are ready to merge the code into the main branch.
+* Main is never broken.
+* All pull request builds and tests for Main are successful.
+* All dependencies managed using Maven, npm, and WebPack.
+* GitHub etiquette is always followed.
 
 ## Planned Epics
 
