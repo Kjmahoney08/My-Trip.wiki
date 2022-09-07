@@ -92,7 +92,6 @@ _paragraphs_
 _paragraphs_
 
 ## Scrums
-_This allows us to track our progress on tasks during the scrum. The #task numbers refer to the issue numbers in GitHub._
 
 #### Wednesday 09/07/2022 
 
