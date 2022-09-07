@@ -94,8 +94,9 @@ _paragraphs_
 ## Scrums
 _This allows us to track our progress on tasks during the scrum. The #task numbers refer to the issue numbers in GitHub._
 
-#### weekday MM/DD/YY
+#### Wednesday 09/07/2022 
 
-   * Tasks completed:
-   * Tasks in progress:
-   * Impediments: 
+   * Tasks completed: Added Dean's name and hometown to about page, Added Dean's Bio to about page, Added Kaden's name and hometown, Added Kaden's bio.
+   * Tasks in progress: Adding team information to about page, Adding Shashank's information to about page, Adding Grant's information to about page,
+                        Adding Nathan's information to about page, Adding Team name to browser, Adding Team name to server pop up.  
+   * Impediments: Most of the team had a hard time setting up the VPN and Docker to be able to run the code, but afterwards team ran smoothly.
