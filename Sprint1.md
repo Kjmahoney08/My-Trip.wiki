@@ -98,5 +98,11 @@ Our team will work more spread out instead of the few days before launch. Since 
 
    * Tasks completed: Added Dean's name and hometown to about page, Added Dean's Bio to about page, Added Kaden's name and hometown, Added Kaden's bio. Added team information to about page, Added Shashank's information to about page, Added Grant's information to about page,
      Added Nathan's information to about page, Added Team name to browser, Added Team name to server pop up.
-   * Tasks in progress:   
-   * Impediments: Most of the team had a hard time setting up the VPN and Docker to be able to run the code, but afterwards team ran smoothly. 
+   * Tasks in progress: Github releases
+   * Impediments: Most of the team had a hard time setting up the VPN and Docker to be able to run the code, but afterwards team ran smoothly.
+
+#### Thursday 09/08/2022
+   * Tasks completed: Github releases for each member.
+   * Tasks in progress: None
+   * Impediments: Release had some issues on 09/07/2022 but the TA's fixed it and we were able to complete it. 
+ 
