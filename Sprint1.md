@@ -71,10 +71,12 @@ by the end of the sprint._
 
 ## Review
 #### Epics completed
+All the Epics were completed.
 
 _paragraphs_
 
 #### Epics not completed
+All the Epics were completed.
 
 _paragraphs_
 
@@ -95,7 +97,7 @@ _paragraphs_
 
 #### Wednesday 09/07/2022 
 
-   * Tasks completed: Added Dean's name and hometown to about page, Added Dean's Bio to about page, Added Kaden's name and hometown, Added Kaden's bio.
-   * Tasks in progress: Adding team information to about page, Adding Shashank's information to about page, Adding Grant's information to about page,
-                        Adding Nathan's information to about page, Adding Team name to browser, Adding Team name to server pop up.  
-   * Impediments: Most of the team had a hard time setting up the VPN and Docker to be able to run the code, but afterwards team ran smoothly.
+   * Tasks completed: Added Dean's name and hometown to about page, Added Dean's Bio to about page, Added Kaden's name and hometown, Added Kaden's bio. Added team information to about page, Added Shashank's information to about page, Added Grant's information to about page,
+     Added Nathan's information to about page, Added Team name to browser, Added Team name to server pop up.
+   * Tasks in progress:   
+   * Impediments: Most of the team had a hard time setting up the VPN and Docker to be able to run the code, but afterwards team ran smoothly. 
