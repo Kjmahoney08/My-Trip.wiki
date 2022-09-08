@@ -67,18 +67,17 @@ by the end of the sprint._
    * Update the team identification (t## team name) in the browser tab (HTML Title tag), (1)
    * Update the team identification in the application header and in the server settings popup. (1)
 
-   * Completed: # epics, # tasks, # story points
+   * Completed: 2 epics, 21 tasks, 21 story points
 
 ## Review
-#### Epics completed
+#### 2 Epics completed
 All the Epics were completed.
 
-_paragraphs_
+Our team was able to fulfill all of the epics that were assigned to us. These two epics were team identification data and the about data epics. Every group member fulfilled their own 3 tasks from about data. The remaining 3 tasks in about data were fulfilled by two group members Shashank and Dean. The 3 tasks in team identification data were fulfilled by Kaden and Nathan. 
 
-#### Epics not completed
+#### 0 Epics not completed
 All the Epics were completed.
 
-_paragraphs_
 
 ## Retrospective
 #### Things that went well
