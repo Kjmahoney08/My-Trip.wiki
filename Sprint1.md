@@ -82,15 +82,15 @@ All the Epics were completed.
 ## Retrospective
 #### Things that went well
 
-_paragraphs_
+Overall our team functioned smoothly. We were able to communicate effectively through Slack and help struggling teammates. We were able to fulfill all of the tasks that were assigned to us and set up all of our dev environments properly. When we did run into issues, team members were accommodating and helpful.
 
 #### Things we need to improve
 
-_paragraphs_
+Our team had a bit of a slow start with setting up our dev environments. Once we communicated with one another we were able to work through it though. We encountered a few merge conflicts and were able to solve most of them fine, however, one led to a failed test after the merge had some issues. There was one instance of merging directly into the main, but the team member immediately realized the problem and is aware of what to do to avoid this in the future.
 
 #### One thing we will change next time
 
-_paragraphs_
+Our team will work more spread out instead of the few days before launch. Since we had some issues with dev environments not being set up yet, we got a late start. We will also communicate a little more effectively. Our plan was not completely communicated to some members due to our Slack being filled with discussion. We will utilize discussion threads to isolate discussions in one area instead of taking up the whole chat area. This will improve communication and keep our discussion area tidier.
 
 ## Scrums
 
