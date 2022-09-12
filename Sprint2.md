@@ -31,7 +31,7 @@ Sprint Leader: **_firstname lastname_**
 
 ## Metrics
 
-* Planned: 2 epics, *# tasks, # story points*
+* Planned: *# epics, # tasks, # story points*
 * Completed: *# epics, # tasks, # story points*
 
 ## Planned Epics
