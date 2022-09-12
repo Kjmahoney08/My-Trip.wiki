@@ -65,10 +65,9 @@ Sprint Leader: **Dean Wittich**
 ## Scrums
 
 #### Monday 9/12/22
-   * Talked about how we might design the first two epics 
-   * Dean said he would be sprint leader for sprint 2
-   * Talked about SP2 plan and completing it by Tuesday at 10pm
-   * Reviewed sprint 1 and what we might do differently for sprint 2 
+   * Tasks completed: None
+   * Tasks in progress: None
+   * Impediments: None
 
 #### *weekday MM/DD* 
 
