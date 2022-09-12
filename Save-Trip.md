@@ -1,4 +1,4 @@
 ## Design: Save Trip
 
 
-![user interface changes diagram](placeholder)
+![Save Trip diagram](placeholder)
