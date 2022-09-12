@@ -3,7 +3,7 @@ Product Goal: **An easy to use, mobile, trip planning application that satisfies
 
 Sprint Goal: **How far is it?**
 
-Sprint Leader: **_firstname lastname_**
+Sprint Leader: **Dean Wittich**
 
 ## Definition of Done
    * The release for `v2.x` was created as a GitHub Release and deployed on black-bottle under TEAM.
@@ -38,7 +38,7 @@ Sprint Leader: **_firstname lastname_**
 
 [**Save Trip:**](SaveTrip) *For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be am option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.*
 
-[**Distances:**](Distances) *paragraph description*
+[**Distances:**](Distances) *The client wants to know the distances related to their trip, including the return leg to the starting point. The distances we will be relaying are the straight line distances, not worrying about roads or any other inconveniences. We will show the distances between legs, show the cumulative distance at each leg, and show the total trip distance. The user would like to choose from different units for distances or create their own. By default miles should be used where earths radius is 3959 and kilometers with an earth radius of 6371. Nautical miles are allowed with an earth radius of 3440. The user should be able to specify their own unit name and earth radius. Last, user-defined units should be remembered across sessions. Local storage is a good way to remember a user setting on the client.  *
 
 ## Review
 #### Epics completed
@@ -63,6 +63,12 @@ Sprint Leader: **_firstname lastname_**
 *paragraphs*
 
 ## Scrums
+
+#### Monday 9/12/22
+   * Talked about how we might design the first two epics 
+   * Dean said he would be sprint leader for sprint 2
+   * Talked about SP2 plan and completing it by Tuesday at 10pm
+   * Reviewed sprint 1 and what we might do differently for sprint 2 
 
 #### *weekday MM/DD* 
 
