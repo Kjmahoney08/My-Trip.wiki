@@ -36,9 +36,9 @@ Sprint Leader: **_firstname lastname_**
 
 ## Planned Epics
 
-[**Save Trip**](SaveTrip)
+[**Save Trip:**](SaveTrip) *paragraph description*
 
-[**Distances**](Distances)
+[**Distances:**](Distances) *paragraph description*
 
 ## Review
 #### Epics completed
