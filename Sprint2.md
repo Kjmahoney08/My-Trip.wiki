@@ -31,12 +31,14 @@ Sprint Leader: **_firstname lastname_**
 
 ## Metrics
 
-* Planned: *# epics, # tasks, # story points*
+* Planned: 2 epics, *# tasks, # story points*
 * Completed: *# epics, # tasks, # story points*
 
 ## Planned Epics
 
-*paragraph*
+[**Save Trip:**](SaveTrip)
+
+[**Distances:**](Distances)
 
 ## Review
 #### Epics completed
