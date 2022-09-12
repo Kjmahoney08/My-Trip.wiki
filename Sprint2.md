@@ -36,7 +36,7 @@ Sprint Leader: **_firstname lastname_**
 
 ## Planned Epics
 
-[**Save Trip:**](Save Trip) *For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be am option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.*
+[**Save Trip:**](SaveTrip) *For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be am option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.*
 
 [**Distances:**](Distances) *paragraph description*
 
