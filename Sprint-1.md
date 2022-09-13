@@ -26,9 +26,9 @@ Sprint Leader: **Kaden Mahoney**
 
 ## Planned Epics
 
-[**About Data:**](AboutData) The user wants to know more about the team that built the application. This is an important factor in their choice of which product to use. Provide the user with information about the team and the people on the team. Provide an image and mission statement for the team. Also provide an image, name, hometown, and short biography for each team member. Use consistent style, format, and voice across all content.
+[**About Data:**](About-Data) The user wants to know more about the team that built the application. This is an important factor in their choice of which product to use. Provide the user with information about the team and the people on the team. Provide an image and mission statement for the team. Also provide an image, name, hometown, and short biography for each team member. Use consistent style, format, and voice across all content.
 
-[**Team Identification Data:**](TeamIdentificationData) The user wants to know the name of the team that built the application components they are currently using. Update the team identification (change **_t## team name_** to **_t18 The Argon-auts_**) in the browser tab (HTML Title tag), the application header, and the server settings popup.
+[**Team Identification Data:**](Team-Identification-Data) The user wants to know the name of the team that built the application components they are currently using. Update the team identification (change **_t## team name_** to **_t18 The Argon-auts_**) in the browser tab (HTML Title tag), the application header, and the server settings popup.
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the beginning of the sprint and what we actually completed
