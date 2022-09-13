@@ -10,7 +10,7 @@ User Interface Changes:
 * Add total trip distance
 
 
-*notes*
+
 
 #### Client Components
 
