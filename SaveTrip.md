@@ -1,4 +1,19 @@
 ## Design: Save Trip
 
+#### User Interface
 
-![Save Trip diagram](placeholder)
+*user interface changes diagram*
+
+*notes*
+
+#### Client Components
+
+*client component changes diagram*
+
+*notes*
+
+#### Server Classes
+
+*class diagram changes*
+
+*notes*
