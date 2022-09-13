@@ -31,7 +31,7 @@ Sprint Leader: **Dean Wittich**
 
 ## Metrics
 
-* Planned: *# 2 epics, # 6 tasks, # story points*
+* Planned: *# 2 epics, # 14 tasks, # 17 story points*
 * Completed: *# epics, # tasks, # story points*
 
 ## Planned Epics
