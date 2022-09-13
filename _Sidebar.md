@@ -20,5 +20,5 @@ Checklists
 - User Experience
 
 Team
-- [Member](Members)
+- [Members](Members)
 - [Working Preferences](Preferences)
