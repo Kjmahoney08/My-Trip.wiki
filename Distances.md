@@ -20,4 +20,5 @@ Note: We decided to put the distances outside the map for clarity.
 
 #### Server Classes
 
-*We will change server classes as required while implementing distance calculation.
+* Server parses the HTTP request, calculates the distance, and generates an HTTP response.
+* We will change server classes as required while implementing distance calculation.
