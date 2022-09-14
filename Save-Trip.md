@@ -13,4 +13,4 @@ There will be three main additions to this epic. We will be adding two buttons a
 
 #### Server Classes
 
-We will be adding three new classes for preferences, save the trip, and save the map. Preferences will be located in components and will store the selected preferences. Save trip and map will be located in trip and will be new classes to download.
+There will be no new server-side additions.
