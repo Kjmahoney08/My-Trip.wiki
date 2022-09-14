@@ -14,6 +14,4 @@
 
 #### Server Classes
 
-*class diagram changes*
-
 *notes*
