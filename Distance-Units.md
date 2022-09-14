@@ -15,7 +15,6 @@
 
 #### Server Classes
 
-* Server parses the HTTP request, calculates the radius in the desired unit and generates a HTTP response.
-* We will change server classes as required while implementing distance unit calculation.
+* No server-side changes required. We will change server classes if required while implementing distance unit calculation.
 
 
