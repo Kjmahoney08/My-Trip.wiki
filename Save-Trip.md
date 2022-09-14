@@ -10,7 +10,7 @@ There will be three main additions to this epic. We will be adding two buttons a
 
 ![client components changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/319810c29fefbff082c86290f350ce4797aab7be/images/savetrip1cropped.jpg)
 
-We will be adding three new client components.
+We will be adding three new client components. We will be adding the save trip and map components. We will also be adding the save preferences. These will interact with one another. The save trip and map components will autofill the preferences as the first save option. If no preference has been set, the preferences will autofill with what is first used. This allows users to shape what they want to save the files as.
 
 #### Server Classes
 
