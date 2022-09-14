@@ -2,7 +2,7 @@
 
 #### User Interface
 
-![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/b39690e7a0728e5b45953173be6fd6599789c934/images/Distances.png)
+![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/c6797f6b136e5ce40b05c82aa8576d49edf6503e/images/Distances.png)
 
 User Interface Changes: 
 * Add cumulative distance covered at each leg
