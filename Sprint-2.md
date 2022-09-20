@@ -78,7 +78,7 @@ Sprint Leader: **Dean Wittich**
 #### Monday 09/19* 
 
 * Tasks completed: *#ghTask, #ghTask, ...*
-* Tasks in progress: #45
+* Tasks in progress: #45, #76, #77
 * Impediments:
 
 #### *weekday MM/DD* 
