@@ -70,10 +70,16 @@ Sprint Leader: **Dean Wittich**
 
 ## Scrums
 
-#### Monday 9/12/22
+#### Monday 09/12
    * Tasks completed: None
    * Tasks in progress: None
    * Impediments: None
+
+#### Monday 09/19* 
+
+* Tasks completed: *#ghTask, #ghTask, ...*
+* Tasks in progress: #45
+* Impediments:
 
 #### *weekday MM/DD* 
 
