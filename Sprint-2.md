@@ -84,7 +84,7 @@ Sprint Leader: **Dean Wittich**
 #### Wednesday 09/21 
 
 * Tasks completed: #66, #69, #70, #74, #78, #79, #80, #92
-* Tasks in progress: #45, #67, #94, #95, #103, #105, #112
+* Tasks in progress: #45, #67, #76, #94, #95, #103, #105, #112
 * Impediments: Changes to classes from the instructor caused significant amounts of work to be redone
 
 #### *weekday MM/DD* 
