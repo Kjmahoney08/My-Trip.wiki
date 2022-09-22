@@ -75,11 +75,17 @@ Sprint Leader: **Dean Wittich**
    * Tasks in progress: None
    * Impediments: None
 
-#### Monday 09/19* 
+#### Monday 09/19 
 
-* Tasks completed: *#ghTask, #ghTask, ...*
-* Tasks in progress: #45, #76, #77
+* Tasks completed: None
+* Tasks in progress: #45, #65, #66, #69, #70, #76, #77
 * Impediments:
+
+#### Wednesday 09/21 
+
+* Tasks completed: #66, #69, #70, #74, #78, #79, #80, #92
+* Tasks in progress: #45, #67, #94, #95, #103, #105, #112
+* Impediments: Changes to classes from the instructor caused significant amounts of work to be redone
 
 #### *weekday MM/DD* 
 
