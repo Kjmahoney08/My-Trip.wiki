@@ -93,6 +93,12 @@ Sprint Leader: **Dean Wittich**
 * Tasks in progress: #96, #104, #116, #124, #125, #126
 * Impediments: Unclear delegation of duties
 
+#### Thursday 09/29 
+
+* Tasks completed: #146, #149, #153, #154, #171, #172
+* Tasks in progress: #48
+* Impediments: Time as release was due at 5pm
+
 #### *weekday MM/DD* 
 
 * Tasks completed: *#ghTask, #ghTask, ...*
