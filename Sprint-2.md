@@ -42,18 +42,16 @@ Sprint Leader: **Dean Wittich**
 
 [**Distance Units:**](Distance-Units) (Optional/Extra) *The user would like to choose from different units for distances or create their own. By default miles should be used where earths radius is 3959 and kilometers with an earth radius of 6371. Nautical miles are allowed with an earth radius of 3440. The user should be able to specify their own unit name and earth radius. Last, user-defined units should be remembered across sessions. Local storage is a good way to remember a user setting on the client.*
 
-[**Trip Improvements:**](Trip-Improvements) (Optional/Extra) *paragraph description*
-
-[**Map Improvements:**](Map-Improvements) (Optional/Extra) *paragraph description*
-
 ## Review
 #### Epics completed
 
-*paragraphs*
+Distances: The server returns an array of the distances. The client receives it and displays the distance for each leg and the cumulative distance at the end of each leg. Showing the total distance for the trip was added after the deadline for the release.
 
 #### Epics not completed
 
-*paragraphs*
+Save Trip: The button for "save trip" was added to the menu, but the functionality was not added.
+
+Distance Units: We were unable to add support for different types of distance units.
 
 ## Retrospective
 #### Things that went well
@@ -97,7 +95,7 @@ Sprint Leader: **Dean Wittich**
 
 * Tasks completed: #146, #149, #153, #154, #171, #172
 * Tasks in progress: #48
-* Impediments: Time as release was due at 5pm
+* Impediments: Time as release was due at 5pm (unnecessarily early in the day)
 
 #### *weekday MM/DD* 
 
