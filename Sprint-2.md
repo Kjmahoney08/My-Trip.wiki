@@ -93,8 +93,8 @@ Distance Units: We were unable to add support for different types of distance un
 
 #### Thursday 09/29 
 
-* Tasks completed: #146, #149, #153, #154, #171, #172
-* Tasks in progress: #48
+* Tasks completed: #46, #47, #51, #146, #149, #153, #154, #171, #172
+* Tasks in progress: #48, #163, #174
 * Impediments: Time as release was due at 5pm (unnecessarily early in the day)
 
 #### *weekday MM/DD* 
