@@ -55,14 +55,17 @@ Distance Units: We were unable to add support for different types of distance un
 
 ## Retrospective
 #### Things that went well
+Communication was the best till now. Everyone contributed to the project. Everyone got a better understanding of the code.
 
 *paragraphs*
 
 #### Things we need to improve
+We must delegate tasks better and schedule our tasks beforehand. We ran into trouble due to not having a schedule. 
 
 *paragraphs*
 
 #### One thing we will change next time
+We will delegate tasks better and schedule our tasks early on during the sprint. 
 
 *paragraphs*
 
