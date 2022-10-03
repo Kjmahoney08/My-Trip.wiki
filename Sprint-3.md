@@ -14,7 +14,7 @@ Sprint Leader: ** **
    * Use ReactStrap for a consistent user experience (no HTML, CSS, style, etc.).
 
 #### Clean Code
-* Code Climate technical debt ratio < 5.
+* Minimize the Code Climate technical debt ratio.
 * Minimize code smells and duplication.
 
 #### Test Driven Development
