@@ -38,6 +38,24 @@ Sprint Leader: ** **
 
 ## Planned Epics
 
+[**Distances:**](Distances) While most of the tasks for the Distances epic were completed in [Sprint 2](Sprint-2), showing the total distance did not make it into the final release for Sprint 2 ([v2.7](https://github.com/CSU-CS-314-Fall-2022/t18/releases/tag/v2.7)). It was, however, added to the initial release for Sprint 3 ([v3.0](https://github.com/CSU-CS-314-Fall-2022/t18/releases/tag/v3.0)).
+
+[**Find Places:**](Find-Places) The user would like to find places to visit that match a simple string to add to their trip. They would like to see a list of matching places and their details, be able to select one or more of these places to add to their trip, be able to select from a list of randomly chosen places[^1], be able to find places by their type - airport, heliport, etc.[^2], and be able to find places in a specific country[^2]. 
+We will use the protocol [find](https://github.com/CSU-CS-314-Fall-2022/product/tree/main/specifications/protocol/find) feature to implement these requests. The server must support valid find requests with the type and where features. The client should send valid find requests to the configured server.
+
+[^1]: Split off into Random Places epic
+[^2]: Split off into Find by Type and Country epic
+
+[**Save Trip:**](Save-Trip) The Save Trip epic was not completed during [Sprint 2](Sprint-2). It has been started and is planned for completion during Sprint 3. 
+For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be an option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.
+
+[**Distance Units:**](Distance-Units) The Distance Units epic was not completed during [Sprint 2](Sprint-2). It has been started and is planned for completion during Sprint 3.
+The user would like to choose from different units for distances or create their own. By default miles should be used where earths radius is 3959 and kilometers with an earth radius of 6371. Nautical miles are allowed with an earth radius of 3440. The user should be able to specify their own unit name and earth radius. Last, user-defined units should be remembered across sessions. Local storage is a good way to remember a user setting on the client.
+
+[**Random Places:**](Random-Places) This epic is split off from the Find Places epic. The user would like to be able to select from a list of randomly chosen places and be able to select one or more of these places to add to their trip.
+
+[**Find by Type and Country:**](Find-by-Type-and-Country) The user would like to be able to find places by their type - airport, heliport, etc., be able to find places in a specific country, and be able to select one or more of these places to add to their trip.
+
 ## Review
 #### Epics completed
 
