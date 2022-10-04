@@ -42,7 +42,7 @@ Sprint Leader: ** **
  While most of the tasks for the Distances epic were completed in [Sprint 2](Sprint-2), showing the total distance did not make it into the final release for Sprint 2 ([v2.7](../releases/tag/v2.7)). It was, however, added to the initial release for Sprint 3 ([v3.0](../releases/tag/v3.0)).
 
 #### [**Find Places:**](Find-Places)  
- The user would like to find places to visit that match a simple string to add to their trip. They would like to see a list of matching places and their details, be able to select one or more of these places to add to their trip, [be able to select from a list of randomly chosen places](Sprint-3#random-places "This is split off into the Random Places epic"), [be able to find places by their type - airport, heliport, etc., and be able to find places in a specific country](Sprint-3#find-by-type-and-country "These are split off into the Find by Type and Country epic").  
+ The user would like to find places to visit that match a simple string to add to their trip. They would like to see a list of matching places and their details, and be able to select one or more of these places to add to their trip.  
  We will use the protocol [find](../../product/tree/main/specifications/protocol/find) feature to implement these requests. The server must support valid find requests with the type and where features. The client should send valid find requests to the configured server.
 
 #### [**Save Trip:**](Save-Trip)  
