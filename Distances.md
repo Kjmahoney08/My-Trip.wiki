@@ -12,7 +12,7 @@ User Interface Changes:
 #### Client Components
 
 * Add a feature that enables the client component to send an HTTP POST request to the server and receive/parse the HTTP response. 
-*Add a feature that refreshes with every new or removed place.
+* Add a feature that refreshes with every new or removed place.
 
 #### Server Classes
 
