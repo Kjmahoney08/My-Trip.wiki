@@ -49,6 +49,8 @@ Sprint Leader: ** **
  The Save Trip epic was not completed during [Sprint 2](Sprint-2). It has been started and is planned for completion during Sprint 3.  
  For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be an option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.
 
+## Optional Epics
+
 #### [**Distance Units:**](Distance-Units)  
  (Optional/Extra) The Distance Units epic was not completed during [Sprint 2](Sprint-2). It has been started and is planned for completion during Sprint 3. The user would like to choose from different units for distances or create their own. By default miles should be used where earths radius is 3959 and kilometers with an earth radius of 6371. Nautical miles are allowed with an earth radius of 3440. The user should be able to specify their own unit name and earth radius. Last, user-defined units should be remembered across sessions. Local storage is a good way to remember a user setting on the client.
 
