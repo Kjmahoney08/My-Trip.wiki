@@ -1,7 +1,7 @@
 ## Design: Distances
 
 #### User Interface
-![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/ddcb726c092c4eb5f5249651c3c86f04f4e4c5c2/images/T18-Find-Place-UI.jpg)
+![user interface changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/c2753b550a55be0dfe7f39fe8d5d9a76726cfd19/images/T18-Find-Place-UIv2.jpg)
 
 ##### User Interface Changes: 
 For this epic we will be adding a option to the add place button within the drop down menu that will take in a string as an option as well, instead of just coordinates. From there resulting places will popup below the search menu and the user will be given an option to possibly add the places.
