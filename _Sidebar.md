@@ -15,7 +15,7 @@ Reviews
 - User Experience 5
 
 Checklists
-- Code Inspection
+- [Code Inspection](Inspection-Checklist)
 - Pull Request Review
 - User Experience
 
