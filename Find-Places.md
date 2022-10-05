@@ -16,9 +16,9 @@ New file sendFindRequest is made in order to send the request for searching the 
 Client will show multiple places in the dropdown in addPlaces in the UI
 
 #### Server Classes
-![Server Classes](../blob/main/images/FindPlaceServerDiagram.jpg)
+![Server Classes](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/FindPlaceServerDiagram.jpg)
 
 ###### Server Changes:
-For this epic, the server will add a Find feature and a find Places request to take in find requests sent from the client to the search through the database and send the appropriate response containing the corresponding places. 
+For this epic, the server will add a Find feature and a find Places request schema. It will accept find requests sent from the client. It will create an SQL query (SELECT statement) to send to the database. It will parse the response from the database and use that to build a find response to send to the client. 
 
-
+The FindRequest.json file will be added to the schemas folder. The MicroServer class will be modified to accept and handle a find request. The ConfigRequest class will be modified to report that the find feature is supported. Two new classes will be added, FindRequest and SQLquery (tentative names). FindRequest will build a response to a find request. SQLquery will build a SQL query and parse the response (it might also handle establishing the connection to the database.
