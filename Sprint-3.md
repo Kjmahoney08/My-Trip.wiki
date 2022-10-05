@@ -3,7 +3,7 @@ Product Goal: **An easy to use, mobile, trip planning application that satisfies
 
 Sprint Goal: **Where should we go?**
 
-Sprint Leader: ** **
+Sprint Leader: Nathan Ritter
 
 ## Definition of Done
    * The release for `v3.x` was created as a GitHub Release and deployed on black-bottle under TEAM.
