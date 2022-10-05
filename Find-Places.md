@@ -10,6 +10,7 @@ For this epic we will be adding a option to the add place button within the drop
 
 
 ###### Client Changes:
+![Client Changes](https://github.com/CSU-CS-314-Fall-2022/t18/blob/22ebd46c5f8bb8f120ae53a38b2ff0b693ae9d33/images/findPlacesClient.png)
 For this epic, the file addPlaces.js will be changed to also accept a string as an input which will then be used to send a HTTP request to the server to use that string to search through database to get resulting places.
 
 #### Server Classes
