@@ -16,7 +16,7 @@ New file sendFindRequest is made in order to send the request for searching the 
 Client will show multiple places in the dropdown in addPlaces in the UI
 
 #### Server Classes
-![Server Classes](../images/FindPlaceServerDiagram.jpg)
+![Server Classes](../tree/main/images/FindPlaceServerDiagram.jpg)
 
 ###### Server Changes:
 For this epic, the server will add a Find feature and a find Places request to take in find requests sent from the client to the search through the database and send the appropriate response containing the corresponding places. 
