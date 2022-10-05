@@ -39,7 +39,7 @@ Sprint Leader: ** **
 ## Planned Epics
 
 #### [**Distances:**](Distances)  
- While most of the tasks for the Distances epic were completed in [Sprint 2](Sprint-2), showing the total distance did not make it into the final release for Sprint 2 ([v2.7](../releases/tag/v2.7)). It was, however, added to the initial release for Sprint 3 ([v3.0](../releases/tag/v3.0)). Moreover, the distances do not show up when loading from a file (eg. usBrews) but will show up when selecting places on the map. We have identified the problem and will fix them.
+ While most of the tasks for the Distances epic were completed in [Sprint 2](Sprint-2), showing the total distance did not make it into the final release for Sprint 2 ([v2.7](../releases/tag/v2.7)). It was, however, added to the initial release for Sprint 3 ([v3.0](../releases/tag/v3.0)). Moreover, the distances do not show up when loading from a file (eg. usBrews) but will show up when selecting places on the map. We have identified the problem and will fix it.
 
 #### [**Find Places:**](Find-Places)  
  The user would like to find places to visit that match a simple string to add to their trip. They would like to see a list of matching places and their details, and be able to select one or more of these places to add to their trip.  
