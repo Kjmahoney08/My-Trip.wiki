@@ -43,7 +43,7 @@ Sprint Leader: Nathan Ritter
 
 #### [**Find Places:**](Find-Places)  
  The user would like to find places to visit that match a simple string to add to their trip. They would like to see a list of matching places and their details, and be able to select one or more of these places to add to their trip.  
- We will use the protocol [find](../../product/tree/main/specifications/protocol/find) feature to implement these requests. The server must support valid find requests with the type and where features. The client should send valid find requests to the configured server.
+ We will use the protocol [find](https://github.com/CSU-CS-314-Fall-2022/product/blob/main/specifications/protocol/find/FindSpecification.md) feature to implement these requests. The server must support valid find requests with the type and where features. The client should send valid find requests to the configured server.
 
 #### [**Save Trip:**](Save-Trip)  
  The Save Trip epic was not completed during [Sprint 2](Sprint-2). It has been started and is planned for completion during Sprint 3.  
