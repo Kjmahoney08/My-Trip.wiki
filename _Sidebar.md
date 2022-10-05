@@ -8,7 +8,7 @@ Sprints
 - Sprint 5
 
 Reviews
-- Code Inspection 3
+- [Code Inspection 3](Code-INspection-3)
 - Code Inspection 4
 - Code Inspection 5
 - User Experience 4
