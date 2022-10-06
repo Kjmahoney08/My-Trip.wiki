@@ -22,6 +22,12 @@ List each potential defect found in the code during preparation. Discuss them in
  * Severity: high/medium/low
  * GitHub #:
 
+### **usePlaces.js:23**
+ * Found by: Dean Wittich, wittichd
+ * Problem: refreshDistances does not get called when a file is uploaded, we need to switch it to update when usePlaces is called.
+ * Severity: medium, as this is important for Distances but doesn't break other parts of Distances.
+ * GitHub #: dwitti
+
 ### **GreatCircleDistance:not sure where this would be implemented?**
  * Found by: grantcs
  * Problem: We cannot show distances less than a mile. Everything below 1 mile is zero, which makes the app pretty much useless for small distances.
