@@ -23,7 +23,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * GitHub #:
 
 ### **GreatCircleDistance:not sure where this would be implemented?**
- * Found by: name, grantcs
+ * Found by: grantcs
  * Problem: We cannot show distances less than a mile. Everything below 1 mile is zero, which makes the app pretty much useless for small distances.
  * Severity: low
  * GitHub #: Grant-Sinclair
