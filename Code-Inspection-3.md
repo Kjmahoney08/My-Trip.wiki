@@ -7,7 +7,7 @@ The goal of an Inspection is to find defects. We first identify the code we wish
 # Preparation 
 Note the amount of time each person spent reviewing the code in preparation for the meeting.
 
-* name, minutes
+* Grant, 60 minutes
 * name, minutes
 * name, minutes
 * name, minutes
@@ -21,3 +21,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: description
  * Severity: high/medium/low
  * GitHub #:
+
+### **GreatCircleDistance:not sure where this would be implemented?**
+ * Found by: name, grantcs
+ * Problem: We cannot show distances less than a mile. Everything below 1 mile is zero, which makes the app pretty much useless for small distances.
+ * Severity: low
+ * GitHub #: Grant-Sinclair
