@@ -69,6 +69,18 @@ Sprint Leader: Nathan Ritter
 
 ## Scrums
 
+#### Wednesday, 10/5 
+
+* Tasks completed: #51, #163
+* Tasks in progress: #177, #179, #181, #194, #199, #200, #201
+* Impediments:
+
+#### Saturday, 10/8
+
+* Tasks completed: #177, #179, #181, #194, #199, #200, #214
+* Tasks in progress: #174, #182, #185, #191, #201, #203 #209
+* Impediments:
+
 #### *weekday MM/DD* 
 
 * Tasks completed: *#ghTask, #ghTask, ...*
