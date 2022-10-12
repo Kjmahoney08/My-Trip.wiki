@@ -10,7 +10,7 @@ Note the amount of time each person spent reviewing the code in preparation for 
 * Grant, 60 minutes
 * Dean Wittich, 60 minutes
 * Kaden Mahoney, 90 minutes
-* name, minutes
+* Nathan, 60 minutes
 * name, minutes
 
 # Problems 
@@ -27,3 +27,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: We cannot show distances less than a mile. Everything below 1 mile is zero, which makes the app pretty much useless for small distances.
  * Severity: low
  * GitHub #: Grant-Sinclair
+
+### **Itinerary.js:30**
+ * Found by: Nathan, nritter8
+ * Problem: At the time of the final Sprint 2 release, the total distance for a trip was not being displayed
+ * Severity: medium (resolved)
+ * GitHub #: 173
