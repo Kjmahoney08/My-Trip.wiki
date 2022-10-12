@@ -26,7 +26,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * Found by: grantcs
  * Problem: We cannot show distances less than a mile. Everything below 1 mile is zero, which makes the app pretty much useless for small distances.
  * Severity: low
- * GitHub #: Grant-Sinclair
+ * GitHub #: 
 
 ### **Itinerary.js:30**
  * Found by: Nathan, nritter8
