@@ -20,7 +20,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * Found by: name, NetID
  * Problem: description
  * Severity: high/medium/low
- * GitHub #:
+ * GitHub #: n/a
 
 ### **GreatCircleDistance:not sure where this would be implemented?**
  * Found by: grantcs
