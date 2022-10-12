@@ -38,13 +38,13 @@ List each potential defect found in the code during preparation. Discuss them in
  * Found by: Nathan, nritter8
  * Problem: the maximum and minimum latitudes and longitudes should probably be constants instead of local variables
  * Severity: low
- * GitHub #: 103
+ * GitHub #: 246
 
 ### **GreatCircleDistance.java:25**
  * Found by: Nathan, nritter8
  * Problem: calculateDistance uses a direct long conversion rather than rounding before the conversion
  * Severity: high
- * GitHub #: 105
+ * GitHub #: 244
 
 ### **usePlaces.test.js:134**
  * Found by: Dean Wittich, wittichd
