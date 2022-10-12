@@ -11,7 +11,7 @@ Note the amount of time each person spent reviewing the code in preparation for 
 * Dean Wittich, 60 minutes
 * Kaden Mahoney, 60 minutes
 * Nathan, 60 minutes
-* name, minutes
+* Shashank, 60 minutes
 
 # Problems 
 List each potential defect found in the code during preparation. Discuss them in the meeting. Add a GitHub issue for each defect that requires a modification to the system.
