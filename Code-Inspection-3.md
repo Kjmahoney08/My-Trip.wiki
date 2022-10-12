@@ -33,3 +33,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: At the time of the final Sprint 2 release, the total distance for a trip was not being displayed
  * Severity: medium (resolved)
  * GitHub #: 173
+
+### **GreatCircleDistance.java:43-44**
+ * Found by: Nathan, nritter8
+ * Problem: the maximum and minimum latitudes and longitudes should probably be constants instead of local variables
+ * Severity: low
+ * GitHub #:
