@@ -57,3 +57,10 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: refreshDistances does not get called when a file is uploaded, we need to switch it to update when usePlaces is called. (resolved)
  * Severity: medium, as this is important for Distances but doesn't break other parts of Distances.
  * GitHub #:
+
+### **DistanceRequest.java:33**
+ * Found by: Kaden, kjm43
+ * Problem: line 33 is an if statement that doesn't have any functionality, not clean code
+ * Severity: low
+ * GitHub #: 70
+
