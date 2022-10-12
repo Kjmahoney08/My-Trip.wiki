@@ -9,7 +9,7 @@ Note the amount of time each person spent reviewing the code in preparation for 
 
 * Grant, 60 minutes
 * Dean Wittich, 60 minutes
-* Kaden Mahoney, 90 minutes
+* Kaden Mahoney, 60 minutes
 * Nathan, 60 minutes
 * name, minutes
 
