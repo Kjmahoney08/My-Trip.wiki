@@ -64,3 +64,16 @@ List each potential defect found in the code during preparation. Discuss them in
  * Severity: low
  * GitHub #: 70
 
+### **accessDb.java:50**
+ * Found by: Shashank, shank007
+ * Problem: static class Select not used
+ * Severity: low
+ * GitHub #: 
+
+### **accessDb.java:17,22**
+ * Found by: Shashank, shank007
+ * Problem: No try-catch statements in outputPlaces and getFoundCount functions
+ * Severity: low
+ * GitHub #:
+
+
