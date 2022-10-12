@@ -1,4 +1,4 @@
-**Subject: _file/methods/line range to review for meeting_**
+**Subject: _DistanceRequest.java and GreatCircleDistance.java_**
 
 **Meeting: _date/time/location of team meeting_**
 
