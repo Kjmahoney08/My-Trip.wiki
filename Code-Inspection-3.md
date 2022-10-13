@@ -50,7 +50,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * Found by: Dean Wittich, wittichd
  * Problem: We need to work on increasing the test coverage of our new distance implementation on the client side.
  * Severity: low
- * GitHub #: N/A
+ * GitHub #: 247
 
 ### **usePlaces.js:23**
  * Found by: Dean Wittich, wittichd
