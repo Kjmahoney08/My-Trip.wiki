@@ -64,6 +64,12 @@ List each potential defect found in the code during preparation. Discuss them in
  * Severity: low
  * GitHub #: 70
 
+### **GreatCircleDistance.java: 43-44**
+ *Found by: Kaden, kjm43
+ * Problem: Variables that never change aren't set to const running the risk of accidentally being changed.
+ * Severity: low
+ * GitHub #: 105
+
 ### **usePlaces.js:51**
  * Found by: Shashank, shank007
  * Problem: append does not append the coordinates of loaded files. (resolved)
