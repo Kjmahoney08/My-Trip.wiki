@@ -56,7 +56,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * Found by: Dean Wittich, wittichd
  * Problem: refreshDistances does not get called when a file is uploaded, we need to switch it to update when usePlaces is called. (resolved)
  * Severity: medium, as this is important for Distances but doesn't break other parts of Distances.
- * GitHub #:
+ * GitHub #: 215
 
 ### **DistanceRequest.java:33**
  * Found by: Kaden, kjm43
