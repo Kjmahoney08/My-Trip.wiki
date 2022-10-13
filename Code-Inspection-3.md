@@ -64,16 +64,16 @@ List each potential defect found in the code during preparation. Discuss them in
  * Severity: low
  * GitHub #: 70
 
-### **accessDb.java:50**
+### **usePlaces.js:51**
  * Found by: Shashank, shank007
- * Problem: static class Select not used
- * Severity: low
- * GitHub #: 
+ * Problem: append does not append the coordinates of loaded files. (resolved)
+ * Severity: medium
+ * GitHub #: 215
 
 ### **accessDb.java:17,22**
  * Found by: Shashank, shank007
- * Problem: No try-catch statements in outputPlaces and getFoundCount functions
+ * Problem: No try-catch statements in outputPlaces and getFoundCount functions.
  * Severity: low
- * GitHub #:
+ * GitHub #: 250
 
 
