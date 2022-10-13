@@ -81,6 +81,12 @@ Sprint Leader: Nathan Ritter
 * Tasks in progress: #174, #182, #185, #191, #201, #203 #209
 * Impediments:
 
+#### Wednesday, 10/12
+
+* Tasks completed: #174, #182, #188, #191, #197, #209, #219, #221, #223, #225, #228, #235, #233, #238, #239, #242, #244
+* Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250
+* Impediments:
+
 #### *weekday MM/DD* 
 
 * Tasks completed: *#ghTask, #ghTask, ...*
