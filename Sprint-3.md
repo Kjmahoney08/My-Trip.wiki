@@ -79,28 +79,28 @@ For next sprint we will be better at sticking to our own issues and helping peop
 
 * Tasks completed: #51, #163
 * Tasks in progress: #177, #179, #181, #194, #199, #200, #201
-* Impediments:
+* Impediments: We had problems with delegating tasks. Multiple people wanted to work on the same thing/function.
 
 #### Saturday, 10/8
 
 * Tasks completed: #177, #179, #181, #194, #199, #200, #214
 * Tasks in progress: #174, #182, #185, #191, #201, #203 #209
-* Impediments:
+* Impediments: Communication issues as because some members worked on the weekend and others did not. This halted our work speed.
 
 #### Wednesday, 10/12
 
 * Tasks completed: #174, #182, #188, #191, #197, #209, #219, #221, #223, #225, #228, #233, #235, #238, #239, #242, #244
 * Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250, #253, #259
-* Impediments:
+* Impediments: Delegating tasks was still a problem. We had no idea how to write tests on the client side.
 
 #### Monday, 10/17 
 
 * Tasks completed: #185, #190, #193, #198, #201, #202, #203, #209, #210, #246, #248, #253, #259
 * Tasks in progress: #230, #250, #261, #263, #265, #267, #268, #274, #275, #279, #285, #287
-* Impediments:
+* Impediments: Members who worked on the backend(database) were done with their work and had nothing else to do for the sprint (We still did some work on the saveTrip but are not including it in this sprint).
 
 #### Wednesday, 10/19 
 
 * Tasks completed: #230, #250, #261, #263, #265, #267, #268, #274, #275
 * Tasks in progress: #183, #184, #185, #186, #187, #189, #192, #206, #207, #217, #279, #281, #285, #287, #292, #294
-* Impediments:
+* Impediments: Had problems with writing tests on the client side.
