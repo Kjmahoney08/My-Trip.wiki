@@ -34,7 +34,7 @@ Sprint Leader: Nathan Ritter
 ## Metrics
 
 * Planned: 3 epics, 37 tasks, 41 story points
-* Completed: 2 epics, 54 tasks, 67 story points*
+* Completed: 2 epics, 54 tasks, 67 story points
 
 ## Planned Epics
 
