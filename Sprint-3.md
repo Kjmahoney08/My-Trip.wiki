@@ -93,6 +93,11 @@ For next sprint we will be better at sticking to our own issues and helping peop
 * Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250, #253, #259
 * Impediments: Delegating tasks was still a problem. We had no idea how to write tests on the client side.
 
+#### Friday, 10/14
+* Met with the TA.
+* Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250, #253, #259
+* Impediments: This scrum wasn't very succinct and wandered a little bit.
+
 #### Monday, 10/17 
 
 * Tasks completed: #185, #190, #193, #198, #201, #202, #203, #209, #210, #246, #248, #253, #259
