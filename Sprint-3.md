@@ -67,7 +67,7 @@ For this sprint we worked faster than last sprint, using the knowledge we gained
 
 #### Things we need to improve
 
-We need to improve on communication amongst the some group members. There are times when more than one person are working on the same thing without the others knowledge, causing issues with uneven workloads within the group. Forcing people who have been working to not receive someone else finished what they were working on.
+We need to improve on communication amongst the some group members. There are times when more than one person are working on the same thing without the others knowledge, causing issues with uneven workloads within the group. Forcing people who have been working to not receive someone else finished what they were working on. We also have worked on some parts of the project that are not required, and have run into problems with code climate. So we could improve on writing test for our code. 
 
 #### One thing we will change next time
 
