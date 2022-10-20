@@ -33,8 +33,8 @@ Sprint Leader: Nathan Ritter
 
 ## Metrics
 
-* Planned: *# epics, # tasks, # story points*
-* Completed: *# epics, # tasks, # story points*
+* Planned: 3 epics, 37 tasks, 41 story points
+* Completed: 2 epics, 54 tasks, 67 story points*
 
 ## Planned Epics
 
@@ -52,7 +52,13 @@ Sprint Leader: Nathan Ritter
 ## Review
 #### Epics completed
 
+[**Distances:**](Distances): We fixed the rounding error we had in the API. We also added the total distance and added a row for the return leg. We also changed how the displayed distances are changed.
+
+[**Find Places:**](Find-Places) We implemented both the server and client sides of Find Places. The server queries the database using the match string and limit that come from the find request. It uses the results to build a list of Places and sends that back to the client. The client has the Add Places modal accept a search string and uses it to build a find request. When it receives a response, it creates a list of places, each with a button to add it to the trip.
+
 #### Epics not completed
+
+[**Save Trip:**](Save-Trip) Modals were added for Save Trip and Preferences, but functionality was not added to them. The menu buttons for the two modals have been disabled until next sprint.
 
 ## Retrospective
 #### Things that went well
@@ -83,12 +89,18 @@ Sprint Leader: Nathan Ritter
 
 #### Wednesday, 10/12
 
-* Tasks completed: #174, #182, #188, #191, #197, #209, #219, #221, #223, #225, #228, #235, #233, #238, #239, #242, #244
-* Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250
+* Tasks completed: #174, #182, #188, #191, #197, #209, #219, #221, #223, #225, #228, #233, #235, #238, #239, #242, #244
+* Tasks in progress: #185, #190, #193, #198, #201, #202, #203, #210, #230, #246, #248, #250, #253, #259
 * Impediments:
 
-#### *weekday MM/DD* 
+#### Monday, 10/17 
 
-* Tasks completed: *#ghTask, #ghTask, ...*
-* Tasks in progress: *#ghTask, #ghTask, ...*
+* Tasks completed: #185, #190, #193, #198, #201, #202, #203, #209, #210, #242 #244, #246, #248, #253, #259
+* Tasks in progress: #230, #250, #261, #263, #265, #267, #268, #274, #275, #279, #285, #287
+* Impediments:
+
+#### Wednesday, 10/19 
+
+* Tasks completed: #230, #250, #261, #263, #265, #267, #268, #274, #275
+* Tasks in progress: #183, #184, #185, #186, #187, #189, #192, #206, #207, #217, #279, #281, #285, #287, #292, #294
 * Impediments:
