@@ -63,15 +63,15 @@ Sprint Leader: Nathan Ritter
 ## Retrospective
 #### Things that went well
 
-*paragraphs*
+For this sprint we worked faster than last sprint, using the knowledge we gained in JavaScript and Java from the distances epic in sprint 2. This allowed us to rely on each other to do the issues assigned to them as well as working better not only as a team, but also as individuals on our own tasks. We had better understanding of both the front-end as well as the back-end work.
 
 #### Things we need to improve
 
-*paragraphs*
+We need to improve on communication amongst the some group members. There are times when more than one person are working on the same thing without the others knowledge, causing issues with uneven workloads within the group. Forcing people who have been working to not receive someone else finished what they were working on.
 
 #### One thing we will change next time
 
-*paragraphs*
+For next sprint we will be better at sticking to our own issues and helping people who are struggling with their task instead of just doing it for them.
 
 ## Scrums
 
