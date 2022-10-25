@@ -39,6 +39,10 @@ Sprint Leader: *name*
 This epic builds off of the previous completed [Find Places](Find-Places). In this epic, we will implement a new addition to the find feature that allows the user to find random places easily. This will be implemented using the 
  [find](https://github.com/CSU-CS-314-Fall-2022/product/blob/main/specifications/protocol/find/FindSpecification.md) feature. The user will be able to click a new button in the Add Place feature labeled Random. A find request is sent and returns random places for the user to choose from.
 
+#### [**Find by Type and Country:**](Find-by-Type-and-Country)  
+This epic builds off of the previous completed [Find Places](Find-Places). In this epic, we will implement a new addition to the find feature that allows the user to specialize the find feature. This will be implemented using the 
+ [find](https://github.com/CSU-CS-314-Fall-2022/product/blob/main/specifications/protocol/find/FindSpecification.md) feature. The user will be able to enter the country in which they want to search in a new text entry box. Also, the user will be able to specify what type of place they are searching for via a new drop-down box option with options for the user to select from.
+
 
 
 #### Trip Optimization:
