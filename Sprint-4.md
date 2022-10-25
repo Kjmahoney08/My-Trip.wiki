@@ -1,4 +1,4 @@
-# Sprint 3
+# Sprint 4
 Product Goal: **An easy to use, mobile, trip planning application that satisfies a global audience.**
 
 Sprint Goal: **Shorter trips!**
@@ -10,21 +10,21 @@ Sprint Leader: *name*
 * The sprint wiki document was updated with planned epics, scrums, metrics, review, retrospective, and design.
 
 ## Policies
-#### Mobile First Design
+### Mobile First Design
 * Design for mobile, tablet, laptop, and desktop in that order.
 * Use ReactStrap for a consistent user experience (no HTML, CSS, style, etc.).
 
-#### Clean Code
+### Clean Code
 * Minimize the Code Climate technical debt ratio.
 * Minimize code smells and duplication.
 
-#### Test Driven Development
+### Test Driven Development
 * Write the tests before writing the code.
 * Create integration tests with Postman.
 * Tests are fully automated.
 * Maximize the test coverage.
 
-#### Processes
+### Processes
 * Incremental development with no big bangs.
 * Main is never broken.
 * All pull request builds and tests for Main are successful.
