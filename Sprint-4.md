@@ -47,7 +47,7 @@ This epic builds off of the previous completed [Find Places](Find-Places). In th
 
 #### Trip Optimization:
 Trip is optimized with the help of the nearest neighbor algorithm to determine the shortest version of the trip. User has the option to decide to choose this shorter version of the trip or choose a different version. The optimized trip is shown instantaneously. 
-#### Save Trip:
+#### [**Save Trip:**](Save-Trip)
 Save Trip was not completed during Sprint 3 so we have decided to work on it during Sprint 4.
 
 For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be an option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.
