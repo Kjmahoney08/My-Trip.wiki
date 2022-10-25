@@ -1,4 +1,3 @@
-# Sprint 4
 Product Goal: **An easy to use, mobile, trip planning application that satisfies a global audience.**
 
 Sprint Goal: **Shorter trips!**
