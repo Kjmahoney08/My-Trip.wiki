@@ -14,6 +14,7 @@ A new button(optimize) is added which when pressed, opens up a dialog box with a
 
 
 #### Server Classes
-
+![Server diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/Server_diagram_55.jpg)
 
 ###### Server Changes:
+For this epic, we will first be adding a tourRequest.json schemas to our server resources as well ass adding tour onto our features list. Plus, we will be adding a tour request to our processRestfulAPI() method on the micro server. That will then call on our tourRequest() file which we will need to create and implement a buildResponse() method inside. That buildResponse method will call a separate file (optimizedTour.java) which will complete the calculations for the new optimized trip which will then be sent back to the client as a response.
