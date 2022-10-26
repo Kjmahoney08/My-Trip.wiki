@@ -9,10 +9,10 @@ For this epic, we will be adding an option to the add place button within the dr
 
 
 #### Client Components
-
+![Client Diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/Client_Diagram_1_50.jpg)
 
 ###### Client Changes:
-
+The changes to be made in this epic are; adding a button to addPlace.js which will set the match string within the find request to "", which will be sent to the server and return a random place which the client will then display and give the user an option to add that place to their trip.
 
 #### Server Classes
 
