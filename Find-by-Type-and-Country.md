@@ -17,8 +17,9 @@ For this epic, we will be adding two options to the add-place button within the 
 
 
 #### Server Classes
+![Server class changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/1ed37cf733d30779ac8b13c08576bbb119507a3f/images/FindPlacebyTypeServerDiagram.jpg)
 
 
 ###### Server Changes:
-
+A new file FindByType will be added to misc/db which will process requests identical to accessDb. FindByType will contain a function called requestbyType() which will return values by Type as requested by the User. 
 
