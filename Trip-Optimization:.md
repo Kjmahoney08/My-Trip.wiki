@@ -1,16 +1,15 @@
-Design: epic name
-User Interface
+##Design: Trip Optimization
+####User Interface
 
-user interface changes diagram
 
-notes
-Client Components
 
-client component changes diagram
+#### Client Components
 
-notes
-Server Classes
 
-class diagram changes
+###### Client Changes:
 
-notes
+
+#### Server Classes
+
+
+###### Server Changes:
