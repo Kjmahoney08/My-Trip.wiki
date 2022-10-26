@@ -2,7 +2,7 @@ Product Goal: **An easy to use, mobile, trip planning application that satisfies
 
 Sprint Goal: **Shorter trips!**
 
-Sprint Leader: *Grant Sinclair*
+Sprint Leader: **Grant Sinclair**
 
 ## Definition of Done
 * The release for `v4.x` was created as a GitHub Release and deployed on black-bottle under TEAM.
