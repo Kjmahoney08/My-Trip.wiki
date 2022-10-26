@@ -45,7 +45,7 @@ This epic builds off of the previous completed [Find Places](Find-Places). In th
 
 
 
-#### [**Trip Optimization:**](Trip Optimization)
+#### [**Trip Optimization:**](Trip-Optimization)
 Trip is optimized with the help of the nearest neighbor algorithm to determine the shortest version of the trip. User has the option to decide to choose this shorter version of the trip or choose a different version. The optimized trip is shown instantaneously. 
 #### [**Save Trip:**](Save-Trip)
 Save Trip was not completed during Sprint 3 so we have decided to work on it during Sprint 4.
