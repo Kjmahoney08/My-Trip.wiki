@@ -33,3 +33,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: Statements for all data from tables not added
  * Severity: low
  * GitHub #: 306
+
+### **accessDb.java:140**
+ * Found by: Kaden, kjm43
+ * Problem: Query statement only uses "Where world.name LIKE" when it should also include Id and municipality as well for the world data base.
+ * Severity: medium
+ * GitHub #: 259
