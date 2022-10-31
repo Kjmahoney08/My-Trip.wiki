@@ -11,7 +11,7 @@ Note the amount of time each person spent reviewing the code in preparation for 
 * Dean Wittich, minutes
 * Kaden Mahoney, 60 minutes
 * Nathan, minutes
-* Shashank, minutes
+* Shashank, 60 minutes
 
 # Problems 
 List each potential defect found in the code during preparation. Discuss them in the meeting. Add a GitHub issue for each defect that requires a modification to the system.
@@ -27,3 +27,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: keys such as id and municipality are not implemented within the joined tables such as continent and country so ID's and municipalities may not be searched as a query.
  * Severity: low
  * GitHub #: 238
+
+### **accessDb.java:132**
+ * Found by: Shashank, shank007
+ * Problem: Statements for all data from tables not added
+ * Severity: low
+ * GitHub #: 306
