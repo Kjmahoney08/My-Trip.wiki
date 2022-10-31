@@ -23,7 +23,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * GitHub #:
 
 ### **accessDb.java:16-19**
- *Found by: Kaden, kjm43
+ * Found by: Kaden, kjm43
  * Problem: keys such as id and municipality are not implemented within the joined tables such as continent and country so ID's and municipalities may not be searched as a query.
  * Severity: low
  * GitHub #: 238
