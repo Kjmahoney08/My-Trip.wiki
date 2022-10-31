@@ -1,0 +1,23 @@
+**Subject: findRequest.java and accessDb.java**
+
+**Meeting: _October 31st, 2022 @ 10:00am on Teams Meeting_**
+
+The goal of an Inspection is to find defects. We first identify the code we wish to inspect, determine the time we wish to meet, and determine the checklist we will use to find faults in our code during the preparation before the meeting.
+
+# Preparation 
+Note the amount of time each person spent reviewing the code in preparation for the meeting.
+
+* Grant, minutes
+* Dean Wittich, minutes
+* Kaden Mahoney, 60 minutes
+* Nathan, minutes
+* Shashank, minutes
+
+# Problems 
+List each potential defect found in the code during preparation. Discuss them in the meeting. Add a GitHub issue for each defect that requires a modification to the system.
+
+### **file:line**
+ * Found by: name, NetID
+ * Problem: description
+ * Severity: high/medium/low
+ * GitHub #:
