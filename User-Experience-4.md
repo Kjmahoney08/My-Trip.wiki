@@ -27,4 +27,4 @@ Note the users' interactions with the system for each of the tasks. Record the s
 | Task | problem, aid, observation | hi/med/low | github# |
 | ---- | ------------------------- | ---------- | ------- |
 |  2   | unable to pan the map     | low        | ??      |
-|  2   | unable to search for country (Brazil) | hi | 369 |
+|  2   | unable to search for country (Brazil) | hi | 370 |
