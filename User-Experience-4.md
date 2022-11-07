@@ -21,6 +21,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 |   Jenny   | F, 30, white |
 |   Ronnie  | M, 12, white |
 |   Zach    | M, 20, white |
+|   Mike    | M, 22, white | 
 
 ### Observations
 
@@ -34,3 +35,4 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |  2   | unable to search for place in Asia | Hi | 370    |
 |  5   | trouble finding the clear all | low    |  N/A    | 
 |  4   | trouble finding the singular remove | low | N/A  | 
+|  2   | could not search for place in Australia | Hi | 370 | 
