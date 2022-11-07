@@ -19,7 +19,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 | Pseudonym | Demographics |
 | --------- | ------------ |
 |   Jenny   | F, 30, white |
-|   Alec    | M, 25, white |
+|   Ronnie  | M, 12, white |
 
 ### Observations
 
