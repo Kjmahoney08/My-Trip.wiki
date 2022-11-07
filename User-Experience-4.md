@@ -35,4 +35,5 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |  2   | unable to search for place in Asia | Hi | 370    |
 |  5   | trouble finding the clear all | low    |  N/A    | 
 |  4   | trouble finding the singular remove | low | N/A  | 
-|  2   | could not search for place in Australia | Hi | 370 | 
+|  2   | could not search for place in Australia | Hi | 370 |
+|  2   | not able to search for specific countries | low | 370 | 
