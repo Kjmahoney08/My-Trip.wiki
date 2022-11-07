@@ -20,6 +20,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 | --------- | ------------ |
 |   Jenny   | F, 30, white |
 |   Ronnie  | M, 12, white |
+|   Zach    | M, 20, white |
 
 ### Observations
 
@@ -29,3 +30,4 @@ Note the users' interactions with the system for each of the tasks. Record the s
 | ---- | ------------------------- | ---------- | ------- |
 |  2   | unable to pan the map     | low        | ??      |
 |  2   | unable to search for country (Brazil) | hi | 370 |
+|  3   | user would like add place box to grey out after adding place | low | ?? |
