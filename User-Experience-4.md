@@ -6,8 +6,11 @@ Each developer should ask the user to accomplish one or more simple tasks while 
 
 Each user should complete the following tasks in 10 minutes. Developers should not guide the user, but the user may ask for help as a last resort. Consider this a failure when it happens.
 
-1. 
-2. 
+1. Find information about the dev team
+2. Add a place to the trip from North America, South America, Europe, Asia, Africa, and Australia (in any order)
+3. Add Dave's Airport to the trip
+4. Remove Dave's Airport from the trip
+5. Clear the trip
 
 ### Demographics
 
