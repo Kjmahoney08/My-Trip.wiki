@@ -31,3 +31,6 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |  2   | unable to pan the map     | low        | ??      |
 |  2   | unable to search for country (Brazil) | hi | 370 |
 |  3   | user would like add place box to grey out after adding place | low | ?? |
+|  2   | unable to search for place in Asia | Hi | 370    |
+|  5   | trouble finding the clear all | low    |  N/A    | 
+|  4   | trouble finding the singular remove | low | N/A  | 
