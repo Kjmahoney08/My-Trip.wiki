@@ -71,8 +71,7 @@ Each member of the team will ask a person outside of the class (preferably a non
 *paragraphs*
 
 ## Scrums
-
-*weekday MM/DD*
-* Tasks completed: *#ghTask, #ghTask, ...*
-* Tasks in progress: *#ghTask, #ghTask, ...*
-* Impediments:
+#### Monday 11/7
+* Met with TA, Sheikh Mannan
+* Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
+* Impediments: slow start to sprint and unsure of where to start opt2 and opt3 implementation 
