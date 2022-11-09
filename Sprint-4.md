@@ -75,3 +75,13 @@ Each member of the team will ask a person outside of the class (preferably a non
 * Met with TA, Sheikh Mannan
 * Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
 * Impediments: slow start to sprint and unsure of where to start opt2 and opt3 implementation 
+
+#### Wednesday 11/8
+* Met with TA, Chloe Burke
+* Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
+* Impediments: 
+
+#### Wednesday 11/8
+* Met with TA, Kang Ho
+* Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
+* Impediments: 
