@@ -31,8 +31,8 @@ Sprint Leader: **Grant Sinclair**
 * GitHub etiquette is always followed.
 
 ## Metrics
-* Planned: *5 epics, 35 tasks, 41 story points*
-* Completed: *2 epics, 23 tasks, 29 story points*
+* Planned: 5 epics, 35 tasks, 41 story points
+* Completed: 2 epics, 23 tasks, 29 story points
 
 ## Planned Epics
 #### [**Find Random Places:**](Find-Random-Places)  
