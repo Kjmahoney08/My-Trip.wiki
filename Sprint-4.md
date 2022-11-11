@@ -31,8 +31,8 @@ Sprint Leader: **Grant Sinclair**
 * GitHub etiquette is always followed.
 
 ## Metrics
-* Planned: *# epics, # tasks, # story points*
-* Completed: *# epics, # tasks, # story points*
+* Planned: *5 epics, 35 tasks, 41 story points*
+* Completed: *2 epics, 23 tasks, 29 story points*
 
 ## Planned Epics
 #### [**Find Random Places:**](Find-Random-Places)  
@@ -55,10 +55,10 @@ Each member of the team will ask a person outside of the class (preferably a non
 
 ## Review
 #### Epics completed
-We completed the find random epic this sprint. We also added a clear query button that removes all entered information in the string query box. For the future epic regarding find, this will also help reduce the need to clear each box information is entered into.
+We completed the Find Random Places and User Experience Improvements epics this sprint. We also added a clear query button that removes all entered information in the string query box. For the future epic regarding find, this will also help reduce the need to clear each box information is entered into.
 
 #### Epics not completed
-We were unable to complete any other epic this sprint. We made good progress in the Trip improvement and find by type and country. We ran into some issues with overplanning. We also had some issues with team members getting sick and being unable to contribute as much.
+We were unable to complete any other epic this sprint. We made good progress in the Trip Optimization and Find by Type and Country. We ran into some issues with overplanning. We also had some issues with team members getting sick and being unable to contribute as much.
 
 ## Retrospective
 #### Things that went well
