@@ -55,20 +55,20 @@ Each member of the team will ask a person outside of the class (preferably a non
 
 ## Review
 #### Epics completed
-We completed the find random epic this sprint. We also added a clear query button that removes all entered information in the string query box. For the future epic regarding find, this will also help reduce the need to clear each box information is entered into.
+*paragraphs*
 
 #### Epics not completed
-We were unable to complete any other epic this sprint. We made good progress in the Trip improvement and find by type and country. We ran into some issues with overplanning. We also had some issues with team members getting sick and being unable to contribute as much.
+*paragraphs*
 
 ## Retrospective
 #### Things that went well
-*paragraphs*
+We fixed most of our issues from last sprint. The communication was the best till now. We definitely figured out how to split tasks among ourselves. We were also able to improve our test coverages and get our code climate points up. 
 
 #### Things we need to improve
-*paragraphs*
+We need to definitely improve on scheduling our tasks better and try to get our stuffs done quicker. 
 
 #### One thing we will change next time
-*paragraphs*
+We got stuck on the type/where for find for a long time which halted our progress. We will skip over stuffs we have problems with and not dwell on it for long. We will also schedule our tasks better. Some team members had a problem with npm which took a long time to fix.
 
 ## Scrums
 #### Monday 11/7
