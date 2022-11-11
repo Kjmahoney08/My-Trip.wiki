@@ -85,3 +85,8 @@ Each member of the team will ask a person outside of the class (preferably a non
 * Met with TA, Kang Ho
 * Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
 * Impediments: npm error is making it hard to work locally 
+
+#### Thursday 11/9
+* Met with the team, talked about everything we needed to do to finish up the sprint
+* Tasks in progress: #349, #333, #367, #330, #328, #317, #309, #307, #304, #61, #60, #58, #54, #52
+* Impediments: time
