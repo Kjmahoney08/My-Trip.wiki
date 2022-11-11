@@ -55,10 +55,10 @@ Each member of the team will ask a person outside of the class (preferably a non
 
 ## Review
 #### Epics completed
-*paragraphs*
+We completed the find random epic this sprint.
 
 #### Epics not completed
-*paragraphs*
+We were unable to complete any other epic this sprint. We made good progress in the Trip improvement and find by type and country.
 
 ## Retrospective
 #### Things that went well
