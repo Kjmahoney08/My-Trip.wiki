@@ -5,7 +5,7 @@ Sprints
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
 - [Sprint 4](Sprint-4)
-- [Sprint 5](Sprint-4)
+- [Sprint 5](Sprint-5)
 
 Reviews
 - [Code Inspection 3](Code-Inspection-3)
