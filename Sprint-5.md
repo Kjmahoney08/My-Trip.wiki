@@ -40,6 +40,11 @@ Sprint Leader: **Shashank Subedi**
 #### [**User Experience Improvements:**](User-Experience-5)
 Each member of the team will ask a person outside of the class (preferably a non-CS person) to try using the application. Team members will ask the users to accomplish one or more simple tasks while monitoring their efforts. The users should attempt to complete the tasks without any aid from the developers. The users' level of success and the difficulties that the users encounter will determine the direction of this epic's development effort and the tasks that will need to be completed.
 
+#### [**Save Trip:**](Save-Trip)
+Save Trip was not completed during Sprint 3 and 4 so we have decided to work on it during Sprint 5, after we finish user experience, so that we can gain some more functionality to our app. 
+
+For the Save Trip epic the user would like to be able to save their trip. They would like to be able to save their trip in a JSON so that they can load it into similar applications as well as a CSV format so they can save it into a spreadsheet or similar tool. The user would also like to be able to save the map in a SVG or KML file so the trip can be viewed with other tools. The user should be able to save the file formats they prefer and the system should save these settings for future sessions. Saving in other formats should still be an option. Acceptable formats are listed in the file specification. Files are saved in the local filesystem.
+
 ## Review
 #### Epics completed
 *paragraphs*
