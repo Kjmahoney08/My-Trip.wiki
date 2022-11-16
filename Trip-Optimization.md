@@ -16,7 +16,7 @@ We will be adding a new tourRequest.js file in order to establish communication 
 
 
 #### Server Classes
-![Server diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/Server_diagram_55.jpg)
+![Server diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/New_tour_Opt_server_50.jpg)
 
 ###### Server Changes:
-For this epic, we will first be adding a tourRequest.json schemas to our server resources as well ass adding tour onto our features list. Plus, we will be adding a tour request to our processRestfulAPI() method on the micro server. That will then call on our tourRequest() file which we will need to create and implement a buildResponse() method inside. That buildResponse method will call a separate file (optimizedTour.java) which will complete the calculations for the new optimized trip which will then be sent back to the client as a response.
+For this epic, we will first be adding a tourRequest.json schemas to our server resources as well ass adding tour onto our features list. Plus, we will be adding a tour request to our processRestfulAPI() method on the micro server. That will then call on our tourRequest() file which we will need to create and implement a buildResponse() method inside. That buildResponse method will call a separate file (nearestNeighbor.java) which will create the data structures necessary to run the algorithms as well as complete the calculations for the new optimized trip which will then be sent back to the client as a response.
