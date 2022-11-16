@@ -12,6 +12,7 @@ A new button(optimize) is added which when pressed, opens up a dialog box with a
 
 
 ###### Client Changes:
+We will be adding a new tourRequest.js file in order to establish communication with the server. It will have three methods of getRequest, getResponse, and getOptimizedList. This sets up communication with the server as well as allows us to just return the list information to other parts of the client. In the Itinerary.js file, we will be adding a new dropdown menu for optimize. This allows us to separate it from the other Trip information. The main additions to this file are the buttons. It will also have a new method for sending the list of places when optimize is clicked, and to set the trip as the optimized list.
 
 
 #### Server Classes
