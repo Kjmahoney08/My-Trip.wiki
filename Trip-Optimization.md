@@ -8,6 +8,7 @@ A new button(optimize) is added which when pressed, opens up a dialog box with a
 
 
 #### Client Components
+![Optimize Client Changes Diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/35ce5456379a1203e97e5766ec698d1558e89e24/images/dwitti-Client-Changes-Tour.jpg)
 
 
 ###### Client Changes:
