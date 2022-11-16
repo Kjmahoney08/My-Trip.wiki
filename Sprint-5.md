@@ -32,7 +32,7 @@ Sprint Leader: **Shashank Subedi**
 * GitHub etiquette is always followed.
 
 ## Metrics
-* Planned: *# epics, # tasks, # story points*
+* Planned: *4 epics, 35 tasks, 39 story points*
 * Completed: *# epics, # tasks, # story points*
 
 ## Planned Epics
