@@ -17,9 +17,9 @@ The getFindRequest function of FindRequest.js will need to be changed to accept 
 
 
 #### Server Classes
-![Server class changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/1ed37cf733d30779ac8b13c08576bbb119507a3f/images/FindPlacebyTypeServerDiagram.jpg)
+![Server class changes diagram](https://github.com/CSU-CS-314-Fall-2022/t18/blob/main/images/Type_and_where_server_50.jpg)
 
 
 ###### Server Changes:
-A new file FindByType will be added to misc/db which will process requests identical to accessDb. FindByType will contain a function called requestbyType() which will return values by Type as requested by the User. 
+The server will take in the request with an identified type and/or where value as long with it, in the findrequest file the type and where strings will be parsed by the buidlResponse() method to then be sent to the acessDb.java file where it will be used to create a new query statment for the data base to gather data points with the desired extra measures.
 
