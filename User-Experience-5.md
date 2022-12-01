@@ -12,7 +12,7 @@ Each user should complete the following tasks in 10 minutes. Developers should n
 4. Search for a place that contains "Dave" that is an airport.
 5. Remove the first inputted place.
 6. Remove all locations.
-7. Load the "usbrews.json" file in tt the trip
+7. Load the "usbrews.json" file into the trip
 
 ### Demographics
 
@@ -20,6 +20,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 
 | Pseudonym | Demographics |
 | --------- | ------------ |
+|   Devon   | 20 year old, female, psychology major |
 
 ### Observations
 
@@ -27,3 +28,10 @@ Note the users' interactions with the system for each of the tasks. Record the s
 
 | Task | problem, aid, observation | hi/med/low | github# |
 | ---- | ------------------------- | ---------- | ------- |
+|   1  | No problem                | N/A        | N/A     |
+|   2  | "Add Place" should say something similar to "Search Place" | low  | N/A  |
+|   3  | "Total" to "Total Distance" | med      | #48     |
+|   4  | No Problem                | N/A        | N/A     |
+|   5  | Trouble finding singular trash can | low | N/A     |
+|   6  | No Problem                |  N/A        | N/A     |
+|   7  | No Problem                |  N/A       |  N/A    |
