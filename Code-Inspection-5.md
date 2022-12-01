@@ -11,7 +11,7 @@ Note the amount of time each person spent reviewing the code in preparation for 
 * Dean Wittich, # minutes
 * Kaden Mahoney, # minutes
 * Nathan, # minutes
-* Shashank, # minutes
+* Shashank, 45 minutes
 
 # Problems 
 List each potential defect found in the code during preparation. Discuss them in the meeting. Add a GitHub issue for each defect that requires a modification to the system.
@@ -21,3 +21,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: description
  * Severity: high/medium/low
  * GitHub #:
+
+### **accessDb.java:16-19 & 132 **
+ * Found by: Shashank, shank007
+ * Problem: All tables not queried 
+ * Severity: medium
+ * GitHub #: 306
