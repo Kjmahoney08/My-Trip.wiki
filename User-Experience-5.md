@@ -6,8 +6,13 @@ Each developer should ask the user to accomplish one or more simple tasks while 
 
 Each user should complete the following tasks in 10 minutes. Developers should not guide the user, but the user may ask for help as a last resort. Consider this a failure when it happens.
 
-1. 
-2. 
+1. Add a place using the map.
+2. Search for a place with coordinates "-152, 43".
+3. Locate the distance from Place A to Place B and the total distance.
+4. Search for a place that contains "Dave" that is an airport.
+5. Remove the first inputted place.
+6. Remove all locations.
+7. Load the "usbrews.json" file in tt the trip
 
 ### Demographics
 
