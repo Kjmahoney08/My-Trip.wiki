@@ -22,7 +22,7 @@ List each potential defect found in the code during preparation. Discuss them in
  * Severity: high/medium/low
  * GitHub #:
 
-### **accessDb.java:16-19 & 132 **
+### **accessDb.java:16-28 & 132 **
  * Found by: Shashank, shank007
  * Problem: All tables not queried 
  * Severity: medium
