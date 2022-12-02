@@ -68,5 +68,5 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |   4  | No Problem                | N/A        | N/A     |
 |   5  | No problem                | N/A        | N/A     |
 |   6  | No problem                | N/A        | N/A     |
-|   7  | No Problem                | N/A        | N/A     |
+|   7  | Took longer to get file loaded but eventually found it | N/A        | N/A     |
 
