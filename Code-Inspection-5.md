@@ -7,7 +7,7 @@ The goal of an Inspection is to find defects. We first identify the code we wish
 # Preparation 
 Note the amount of time each person spent reviewing the code in preparation for the meeting.
 
-* Grant, # minutes
+* Grant, 46# minutes
 * Dean Wittich, # minutes
 * Kaden Mahoney, # minutes
 * Nathan, # minutes
@@ -25,5 +25,11 @@ List each potential defect found in the code during preparation. Discuss them in
 ### **accessDb.java:16-28 & 132**
  * Found by: Shashank, shank007
  * Problem: All tables not queried 
+ * Severity: medium
+ * GitHub #: 306
+
+### **accessDb.java:16-28 & 132**
+ * Found by: grant, grantcs
+ * Problem: ALL tables not queried 
  * Severity: medium
  * GitHub #: 306
