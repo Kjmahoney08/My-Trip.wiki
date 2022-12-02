@@ -24,6 +24,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 |   Megan   | 22 year old, female, nurse |
 |   Autumn  | 22 year old, female, liberal arts major |
 |   Josiah  | 22 years old, male, landscaper |
+|   Jenny   | 31 year old, female, homemaker |
 
 ### Observations
 
@@ -70,3 +71,12 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |   6  | No problem                | N/A        | N/A     |
 |   7  | Took longer to get file loaded but eventually found it | N/A        | N/A     |
 
+| Task | problem, aid, observation | hi/med/low | github# |
+| ---- | ------------------------- | ---------- | ------- |
+|   1  | No problem                | N/A        | N/A     |
+|   2  | No problem                | N/A        | N/A     |
+|   3  | No problem                | N/A        | N/A     |
+|   4  | No Problem                | N/A        | N/A     |
+|   5  | No problem                | N/A        | N/A     |
+|   6  | No problem                |  N/A       | N/A     |
+|   7  | Needed help locating usBrews.json |  N/A       | N/A     |
