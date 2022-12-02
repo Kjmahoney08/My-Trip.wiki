@@ -23,6 +23,7 @@ Age, nationality, and other background information can sometimes be helpful in u
 |   Devon   | 20 year old, female, psychology major |
 |   Megan   | 22 year old, female, nurse |
 |   Autumn  | 22 year old, female, liberal arts major |
+|   Josiah  | 22 years old, male, landscaper |
 
 ### Observations
 
@@ -58,3 +59,14 @@ Note the users' interactions with the system for each of the tasks. Record the s
 |   5  | No problem                | N/A        | N/A     |
 |   6  | Remove all could be on the main page               |  N/A       | N/A     |
 |   7  | No Problem                |  N/A       | N/A     |
+
+| Task | problem, aid, observation | hi/med/low | github# |
+| ---- | ------------------------- | ---------- | ------- |
+|   1  | No problem                | N/A        | N/A     |
+|   2  | No problem                | N/A        | N/A     |
+|   3  | No problem                | N/A        | N/A     |
+|   4  | No Problem                | N/A        | N/A     |
+|   5  | No problem                | N/A        | N/A     |
+|   6  | No problem                | N/A        | N/A     |
+|   7  | No Problem                | N/A        | N/A     |
+
