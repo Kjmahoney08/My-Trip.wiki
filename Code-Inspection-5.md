@@ -7,7 +7,7 @@ The goal of an Inspection is to find defects. We first identify the code we wish
 # Preparation 
 Note the amount of time each person spent reviewing the code in preparation for the meeting.
 
-* Grant, 46# minutes
+* Grant, 46 minutes
 * Dean Wittich, # minutes
 * Kaden Mahoney, # minutes
 * Nathan, # minutes
