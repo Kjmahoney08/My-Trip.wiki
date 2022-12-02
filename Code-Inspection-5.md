@@ -8,7 +8,7 @@ The goal of an Inspection is to find defects. We first identify the code we wish
 Note the amount of time each person spent reviewing the code in preparation for the meeting.
 
 * Grant, 46 minutes
-* Dean Wittich, # minutes
+* Dean Wittich, 40 minutes
 * Kaden Mahoney, # minutes
 * Nathan, # minutes
 * Shashank, 45 minutes
@@ -33,3 +33,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: ALL tables not queried 
  * Severity: medium
  * GitHub #: 306
+
+### **AddPlace.js:249**
+ * Found by: Dean W, wittichd
+ * Problem: Need to finish up client type and where.
+ * Severity: low
+ * GitHub #: 433
