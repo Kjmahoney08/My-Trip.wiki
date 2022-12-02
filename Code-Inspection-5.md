@@ -39,3 +39,9 @@ List each potential defect found in the code during preparation. Discuss them in
  * Problem: Need to finish up client type and where.
  * Severity: low
  * GitHub #: 433
+
+### **FindRequest.java:23-25**
+ * Found by: Kaden, kjm43
+ * Problem: when limit is equal to 0, it is set to found messing up the limit value on response.
+ * Severity: high
+ * GitHub #: 370
