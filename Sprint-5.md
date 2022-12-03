@@ -69,7 +69,7 @@ For the Save Trip epic the user would like to be able to save their trip. They w
 *paragraphs*
 
 ## Scrums
-#### *weekday MM/DD*
+#### *weekday 12/01*
 * Tasks completed: *#ghTask, ghTask, ...*
 * Tasks in progress: *#ghTask, ghTask, ...*
-* Impediments:
+* Impediments: Tasks not delegated properly
