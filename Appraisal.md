@@ -44,6 +44,8 @@ Level 3 - Sometimes
 
 Improvements
 
+The main improvements to be made would be to keep the stakeholder in mind more and to estimate our potential task completions more accurately.
+
 
 Estimation - Scribe: Dean W
 
@@ -65,6 +67,7 @@ Level 3 - Sometimes
 
 Improvements
 
+We could improve by getting a more precise idea of how much time and commitment a task needs. Another thing to improve is to record how long we thought a task would take and figure out how much it actually takes.
 
 Monitor and Control
 
