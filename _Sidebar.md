@@ -13,6 +13,7 @@ Reviews
 - [Code Inspection 5](Code-Inspection-5)
 - [User Experience 4](User-Experience-4)
 - [User Experience 5](User-Experience-5)
+- [Appraisal](Appraisal)
 
 Checklists
 - [Code Inspection](Inspection-Checklist)
