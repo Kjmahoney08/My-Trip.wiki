@@ -18,9 +18,10 @@ The evidence should be recorded on bullets following the level title line. This 
 
 Project Management
 
-Planning
+Planning - Scribe: Dean W
 
-Level 1 -
+Level 1 - Always
+ Planning was one of our strongest CMMI components. After the first Sprint, we started understanding it very well and began working in a very effective way. Our list and initial assigning occurred in google docs. People who were well acquainted with different parts would right down ideas for tasks and we would effectively split who created each task on zenhub. From there we had a good idea of who would begin with what job. EX. - https://docs.google.com/document/d/1kE0JlauGW-yNY4a29aBZ33nGhZAoFOCEq3WrVLsRp6s/edit
 
 
 Level 2 -
@@ -32,7 +33,7 @@ Level 3 -
 Improvements
 
 
-Estimation
+Estimation - Scribe: Dean W
 
 Level 1 -
 
