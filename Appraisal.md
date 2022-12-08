@@ -96,32 +96,47 @@ Level 3 -
 Improvements
 
 
-Process Quality Assurance
+Process Quality Assurance - scribe: Grant Sinclair 
 
-Level 1 -
+Level 1 - Always 
 
+* We always identified and addressed processes and work product issues.
 
-Level 2 -
+Level 2 - Sometimes
 
+* Develop, keep updated, and follow a quality assurance approach and plan based on historical quality data did not happen much as getting functionality to the epics was most important. 
+* Throughout the project, we only sometimes objectively evaluated selected performed processes and work products against the recorded process and applicable standards.
+* We did communicate quality and non-compliance issues but we did not usually ensure their resolution. 
+* We did often record and use results of quality assurance activities 
 
-Level 3 -
+Level 3 - Never 
 
-
-Improvements
-
-
-Software Development
-
-Configuration Management
-
-Level 1 -
-
-
-Level 2 -
-
+* We did not have enough time to go through and identify and record opportunities for improvement during quality assurance activities.
 
 Improvements
 
+Our testing could have been better to ensure quality control.
+
+Software Development 
+
+Configuration Management - scribe: Grant Sinclair 
+
+Level 1 - Always 
+
+* We most always did version control 
+
+Level 2 - Never
+
+* Identify items to be placed under configuration management 
+* Develop, keep updated, and use configuration management and change management system did not happen as much as we did not go back to completed items. 
+* Develop or release baseline for internal use or for delivery to the customer was usually done.
+* Manage changes to the item under configuration management did not happen often as changes were not usually needed just additions to previous code.
+* We did not develop, keep updated, and use record describing items under configuration management
+* Perform configuration audits to maintain the integrity of configuration baselines, changes, and content of the configuration management system did not happen a lot.
+
+Improvements
+
+Configuration management was almost an after thought for out team because of the short time in between projects. Also we never budgeted out time for this and created epics and issues to address this which could have been done. 
 
 Technical Solution
 
