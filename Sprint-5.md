@@ -56,7 +56,7 @@ For the Save Trip epic the user would like to be able to save their trip. They w
 *paragraphs*
 
 #### Epics not completed
-*paragraphs*
+*We worked on epics Save Trip and Tour. Sadly we were not able to complete these epics but we did make a lot of progress on both. For save trip it was very close to being done, however, in order to improve our test coverage and due to it not being completed we decided to remove all parts.*
 
 ## Retrospective
 #### Things that went well
