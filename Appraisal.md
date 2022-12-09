@@ -205,7 +205,7 @@ Level 2 - Always
 * All the procedures for verification and validation were completed as our project will not build in case we did not.
 
 
-Level 3 - Sometimes
+Level 3 - Seldom
 * Our User Experience tab has a list of people who used our application with little to no knowledge about tech. This helped us validate our results and efficiently communicated what we should fix or what should we change to our application.
 
 Improvements
@@ -219,7 +219,7 @@ Level 1 - Always
 * If we find any issues with the pull request we write a comment or text the problem in slack for the other person to see it.
 
 
-Level 2 - Sometimes
+Level 2 - Seldom
 * We had a page for Code Inspection where we put all the problems we had with our code with specific files and lines which was reviewed by other members for debug. 
 * We also discussed how we were gonna fix those issues and who was going to work on it.
 * Moreover, we had equal participation in terms of merging pull requests by each members. 
