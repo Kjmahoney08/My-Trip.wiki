@@ -86,17 +86,19 @@ Our group overall did good within this specific category, our main improvements 
 
 Requirements Management and Development - Scribe: Kaden Mahoney: kjm43
 
-Level 1 -
+Level 1 - Always
+* The team recorded requirements for each activity and sprint  
 
 
-Level 2 -
+Level 2 - Usually
+* We took in stakeholders needs and expectations and them transformed them into a prioritized list of requirements we as a team needed to complete. As well as, we lacked a little in understanding the requirement's providers and how they related to the requirements themselves at times. Our team overall did each give a lot of commitment within sprints consistently throughout, with the exception of sprint 5 and finals. Finally, we did a good job at ensuring that plans and actives were consistent with requirements.
 
-
-Level 3 -
+Level 3 - Seldom
+* This is were our team lacked. We were on the slower side of developing operational concepts and scenarios as well as ensuring that requirements or necessary and sufficient. We did a decent job at balancing stakeholders needs.
 
 
 Improvements
-
+* We need to improve on the overall keeping requirements in mind form the stakeholder, adding to the mindset our understanding of those requirements and adding consistency within our plans and work put up against those needs. Overall, if we as team went more in-depth to further our understanding and knowledge of requirements at times throughout the project we would have been better off with everything in general. Not to say we did terribly, because we still believe we did a good job, just with room for improvement.
 
 Process Quality Assurance - scribe: Grant Sinclair 
 
