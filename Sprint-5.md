@@ -75,6 +75,6 @@ In the future we need to set our expectations more realistically. Once again our
 
 ## Scrums
 #### *weekday 12/01*
-* Tasks completed: *#ghTask, ghTask, ...*
-* Tasks in progress: *#ghTask, ghTask, ...*
+* Tasks completed: *Tasks completed: #448, #447, #445*
+* Tasks in progress: *Tasks in progress: #464, #462, #460, #458, $455, #454, #45, #449*
 * Impediments: Tasks not delegated properly
