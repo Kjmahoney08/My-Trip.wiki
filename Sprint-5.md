@@ -82,4 +82,9 @@ In the future we need to set our expectations more realistically. Once again our
 #### *weekday 12/07*
 * Tasks completed: #464, #462, #460, #458, $455, #454, #45, #449 
 * Tasks in progress: #476, #474, #473, #471, #469
-* Impediments: Sicknesses 
+* Impediments: Sicknesses
+ 
+### *weekday 12/08*
+* Tasks completed: #476, #474, #473, #471, #469
+* Tasks in progress: None
+* Impediments: Last week before finals, not a lot of time, poor testing
