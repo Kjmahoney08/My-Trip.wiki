@@ -192,30 +192,43 @@ Improvements
 We could have done a better job of planning how we were going to adhere to the protocol specifications. We sometimes missed some of the smaller details of how the protocols worked. We weren't always sure of some of the specifics of the protocol specifications and we should have asked for clarification on said details.
 
 
-Verification and Validation - 
+Verification and Validation - Scribe: Shashank Subedi
 
-Level 1 -
-
-
-Level 2 -
-
-
-Level 3 -
-
-
-Improvements
-
-
-Peer Reviews - 
-
-Level 1 -
+Level 1 - Always
+* We always verified that the requirements were met and the results were efficiently communicated. Our code always passed the schema and delivered the results as can be seen on our servers.
+* We also made sure that every PR and every changed were thoroughly checked and approved by another team member to make sure we were on the right path.
 
 
 Level 2 -
+* Most of the components required for verification and validation were already provided for us which we used efficiently
+* All the environment components were updated throughout the project as it was a requirement for the code to build.
+* All the procedures for verification and validation were completed as our project will not build in case we did not.
 
 
 Level 3 -
-
+* Our User Experience tab has a list of people who used our application with little to no knowledge about tech. This helped us validate our results and efficiently communicated what we should fix or what should we change to our application.
 
 Improvements
+We 
+
+
+Peer Reviews - Scribe: Shashank Subedi
+
+Level 1 - Always
+* We always made a pull request which were verified by another team members by running the branch on their computer before merging the pull request.
+* If we find any issues with the pull request we write a comment or text the problem in slack for the other person to see it.
+
+
+Level 2 - Sometimes
+* We had a page for Code Inspection where we put all the problems we had with our code with specific files and lines which was reviewed by other members for debug. 
+* We also discussed how we were gonna fix those issues and who was going to work on it.
+* Moreover, we had equal participation in terms of merging pull requests by each members. 
+In case any Pull Request was more than 30 lines, we had multiple people merge the pull request and additional people when it was more than 60 lines.
+
+
+Level 3 - Never
+* We had no time to analyze results and data  from peer reviews.
+
+Improvements: 
+We could have done inspections more frequently and had more peer reviews through the sprints. 
 
