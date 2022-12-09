@@ -33,7 +33,7 @@ Sprint Leader: **Shashank Subedi**
 
 ## Metrics
 * Planned: 4 epics, 49 tasks, 59 story points
-* Completed: *# epics, # tasks, # story points*
+* Completed: *2 epics, 44 tasks, 47 story points*
 
 ## Planned Epics
 
