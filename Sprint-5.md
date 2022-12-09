@@ -79,7 +79,7 @@ In the future we need to set our expectations more realistically. Once again our
 * Tasks in progress: *Tasks in progress: #464, #462, #460, #458, $455, #454, #45, #449*
 * Impediments: Tasks not delegated properly
 
-### *weekday 12/07*
+#### *weekday 12/07*
 * Tasks completed: #464, #462, #460, #458, $455, #454, #45, #449 
 * Tasks in progress: #476, #474, #473, #471, #469
 * Impediments: Sicknesses 
