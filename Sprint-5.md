@@ -60,13 +60,18 @@ For the Save Trip epic the user would like to be able to save their trip. They w
 
 ## Retrospective
 #### Things that went well
-*paragraphs* 
+
+Our team improved our communication and had more frequent calls to communicate verbally with one another. This helped us understand who was doing what better and allowed us to support each other in a more meaningful way. We made good progress in some epics and revisited our previous epics to fix some issues with API.
+
 
 #### Things we need to improve
-*paragraphs*
+
+While our time management was improved over the last sprint, we ran into an issue of overplanning. We did not take into account how busy we would be during finals week, as well as it is the time of year when many people are getting sick. In the future, we need to prepare for these possibilities.
+
 
 #### One thing we will change next time
-*paragraphs*
+
+In the future we need to set our expectations more realistically. Once again our sprint coincided with large tests and projects for some members meaning we had less time overall to work on the project. Also we would improve our focus on tackling one epic at a time. If we were more selective in what tasks we completed we would likely be further in other epics than we are now.
 
 ## Scrums
 #### *weekday 12/01*
