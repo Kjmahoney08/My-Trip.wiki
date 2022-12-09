@@ -53,7 +53,7 @@ For the Save Trip epic the user would like to be able to save their trip. They w
 
 ## Review
 #### Epics completed
-*paragraphs*
+*We completed the epics find, type, and where. Although our find was pretty much completed we found some issues that had to be addressed during this sprint. Find by type and where were also completed this sprint. We also completed Distance Units*
 
 #### Epics not completed
 *We worked on epics Save Trip and Tour. Sadly we were not able to complete these epics but we did make a lot of progress on both. For save trip it was very close to being done, however, in order to improve our test coverage and due to it not being completed we decided to remove all parts.*
@@ -78,3 +78,8 @@ In the future we need to set our expectations more realistically. Once again our
 * Tasks completed: *Tasks completed: #448, #447, #445*
 * Tasks in progress: *Tasks in progress: #464, #462, #460, #458, $455, #454, #45, #449*
 * Impediments: Tasks not delegated properly
+
+weekday 12/07
+Tasks completed: #464, #462, #460, #458, $455, #454, #45, #449 
+Tasks in progress: #476, #474, #473, #471, #469
+Impediments: Sicknesses 
