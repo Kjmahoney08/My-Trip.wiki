@@ -142,7 +142,57 @@ Improvements
 
 Configuration management was almost an after thought for out team because of the short time in between projects. Also we never budgeted out time for this and created epics and issues to address this which could have been done. 
 
-Technical Solution
+Technical Solution - scribe: Nathan R
+
+Level 1 - Always
+* For the epics that we completed, our solution met the requirements
+
+
+Level 2 - Usually
+* We created our designs for the epics we attempted
+* Our designs addressed the issues that we identified prior to starting
+* We didn't have a good way to provide guidance on the use of our product
+* We could have benefitted from making a Help section or a User Guide that helped explain any of the less obvious details
+
+
+Level 3 - Seldom
+* We didn't develop any specific criteria for our design decisions
+* We didn't develop alternate solutions. We only created one design for each epic
+* We didn't perform any analyses for how components could be reused, but we did reuse components throughout the process
+* We based our solutions on the designs that we had created
+* We could have better fleshed out our design information
+* Our designs were more high-level and basic and didn't help very much with the implementation details
+
+
+Improvements
+
+We could have better standardized our design process. It was mostly ad-hoc, with each part of an epic's design being created separately. We could have created a way to communicate how to use our solutions.
+
+
+Product Integration - scribe: Nathan R
+
+Level 1 - Always
+* We used Github's Release system to assemble our solutions and deliver them to the customer
+
+
+Level 2 - Usually
+* We didn't have a codified integration strategy
+* We made sure that our solution operated with other teams' solutions
+* We made sure that our components worked according to design requirements before attempting to perform interoperability testing
+
+
+Level 3 - Usually
+* We didn't maintain the protocol specifications
+* We adhered to the protocol specifications to ensure proper integration
+* We performed testing to confirm that our components adhered to the protocol specifications
+
+
+Improvements
+
+We could have done a better job of planning how we were going to adhere to the protocol specifications. We sometimes missed some of the smaller details of how the protocols worked. We weren't always sure of some of the specifics of the protocol specifications and we should have asked for clarification on said details.
+
+
+Verification and Validation - 
 
 Level 1 -
 
@@ -156,35 +206,7 @@ Level 3 -
 Improvements
 
 
-Product Integration
-
-Level 1 -
-
-
-Level 2 -
-
-
-Level 3 -
-
-
-Improvements
-
-
-Verification and Validation - scribe: Nathan R
-
-Level 1 -
-
-
-Level 2 -
-
-
-Level 3 -
-
-
-Improvements
-
-
-Peer Reviews - scribe: Nathan R
+Peer Reviews - 
 
 Level 1 -
 
