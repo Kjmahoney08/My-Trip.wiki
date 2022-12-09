@@ -168,7 +168,7 @@ Level 3 -
 Improvements
 
 
-Verification and Validation
+Verification and Validation - scribe: Nathan R
 
 Level 1 -
 
@@ -182,7 +182,7 @@ Level 3 -
 Improvements
 
 
-Peer Reviews
+Peer Reviews - scribe: Nathan R
 
 Level 1 -
 
