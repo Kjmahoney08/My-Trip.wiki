@@ -33,7 +33,7 @@ Sprint Leader: **Shashank Subedi**
 
 ## Metrics
 * Planned: 4 epics, 49 tasks, 59 story points
-* Completed: *2 epics, 44 tasks, 47 story points*
+* Completed: 4 epics, 44 tasks, 47 story points
 
 ## Planned Epics
 
@@ -53,10 +53,10 @@ For the Save Trip epic the user would like to be able to save their trip. They w
 
 ## Review
 #### Epics completed
-*We completed the epics find, type, and where. Although our find was pretty much completed we found some issues that had to be addressed during this sprint. Find by type and where were also completed this sprint. We also completed Distance Units*
+We completed the epics Find (Places/Protocol) and Find by Type and Country. Although our find was pretty much completed we found some issues that had to be addressed during this sprint. Find by type and where were also completed this sprint. We also completed Distance Units and User Experience Improvements
 
 #### Epics not completed
-*We worked on epics Save Trip and Tour. Sadly we were not able to complete these epics but we did make a lot of progress on both. For save trip it was very close to being done, however, in order to improve our test coverage and due to it not being completed we decided to remove all parts.*
+We worked on epics Save Trip and Tour. Sadly we were not able to complete these epics but we did make a lot of progress on both. For save trip it was very close to being done, however, in order to improve our test coverage and due to it not being completed we decided to remove all parts.
 
 ## Retrospective
 #### Things that went well
@@ -85,6 +85,6 @@ In the future we need to set our expectations more realistically. Once again our
 * Impediments: Sicknesses
  
 ### *weekday 12/08*
-* Tasks completed: #476, #474, #473, #471, #469
+* Tasks completed: #247, #302, #304, #318, #327, #415, #416, #467, #468, #470, #471, #473, #474, #476
 * Tasks in progress: None
 * Impediments: Last week before finals, not a lot of time, poor testing
