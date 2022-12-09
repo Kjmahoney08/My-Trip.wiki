@@ -69,20 +69,22 @@ Improvements
 
 We could improve by getting a more precise idea of how much time and commitment a task needs. Another thing to improve is to record how long we thought a task would take and figure out how much it actually takes.
 
-Monitor and Control
+Monitor and Control - Scribe: Kaden Mahoney, kjm43
 
-Level 1 -
+Level 1 - Always
+* Overall we did a great job as a group monitoring and recording our tasks completed as well as we did an amazing job at identifying problems that team members had and ones we all had as a team and working together to solve those issues.
 
+Level 2 - Usually
+* As a team, we did a good job at tracking results against the size, effort, schedule, etc. We also, did a good job tracking the involvement of stakeholders within the project itself by weekly discussions with the stakeholders (TAs) provided by the class.
 
-Level 2 -
-
-
-Level 3 -
+Level 3 - Seldom
+* We were great at managing the project using our project plan and process and managing problems and resolving issues with the stakeholders.
 
 
 Improvements
+Our group overall did good within this specific category, our main improvements consist of monitoring our own work environments as a team to identify issues and managing the operations and support transitions especially amongst ourselves. 
 
-Requirements Management and Development
+Requirements Management and Development - Scribe: Kaden Mahoney: kjm43
 
 Level 1 -
 
