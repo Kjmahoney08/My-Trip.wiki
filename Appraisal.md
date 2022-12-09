@@ -199,17 +199,17 @@ Level 1 - Always
 * We also made sure that every PR and every changed were thoroughly checked and approved by another team member to make sure we were on the right path.
 
 
-Level 2 -
+Level 2 - Always
 * Most of the components required for verification and validation were already provided for us which we used efficiently
 * All the environment components were updated throughout the project as it was a requirement for the code to build.
 * All the procedures for verification and validation were completed as our project will not build in case we did not.
 
 
-Level 3 -
+Level 3 - Sometimes
 * Our User Experience tab has a list of people who used our application with little to no knowledge about tech. This helped us validate our results and efficiently communicated what we should fix or what should we change to our application.
 
 Improvements
-We 
+We had problems setting up postman and did not use it that often which we should have done. 
 
 
 Peer Reviews - Scribe: Shashank Subedi
@@ -230,5 +230,5 @@ Level 3 - Never
 * We had no time to analyze results and data  from peer reviews.
 
 Improvements: 
-We could have done inspections more frequently and had more peer reviews through the sprints. 
+We could have done inspections more frequently and had more peer reviews throughout the sprints. 
 
